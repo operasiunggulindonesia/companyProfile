@@ -4,6 +4,13 @@ import Link from "next/link";
 import Image from "next/image";
 import { useEffect, useState, useRef } from "react";
 
+// ================= Partner Community =================
+const communityPartnerLogos = [
+  "/partner/OMS.jpeg",
+  "/partner/NLC.jpeg",
+  "/partner/ASCI.jpeg",
+];
+
 // ================= Partner Industri =================
 const industryPartnerLogos = [
   "/partner/bankArthaya.png",
@@ -45,6 +52,8 @@ const universityPartnerLogos = [
   "/partner/utm.png",
   "/partner/matana.png",
   "/partner/unhas.jpg",
+  "/partner/UNISKA.png",
+  "/partner/UNESA.png",
 ];
 
 const allMembers = [
@@ -2018,7 +2027,6 @@ export default function AboutCompany() {
         {/* ── PARTNERS ── */}
         <section className="partners-section">
           <div className="sec-wrap">
-            {/* Industry Partners */}
             <p
               className="sec-eyebrow"
               data-animate
@@ -2027,6 +2035,82 @@ export default function AboutCompany() {
             >
               OUR COLLABORATIONS
             </p>
+            {/* Community Partners */}
+            <h2
+              className="sec-title"
+              data-animate
+              data-anim="up"
+              data-delay="1"
+            >
+              Our Community Partners
+            </h2>
+            <p className="sec-desc" data-animate data-anim="up" data-delay="2">
+              Building meaningful connections with professional communities,
+              industry networks, and organizations to foster collaboration,
+              knowledge sharing, and collective growth.
+            </p>
+            <div
+              className="sec-divider"
+              data-animate
+              data-anim="fade"
+              data-delay="3"
+            />
+            {/* <div
+              className="marquee-wrap"
+              data-animate
+              data-anim="fade"
+              data-delay="0"
+            >
+              <div className="marquee-track">
+                `{" "}
+                {[...communityPartnerLogos, ...communityPartnerLogos].map(
+                  (logo, i) => (
+                    <div
+                      key={`community-${i}`}
+                      style={{
+                        flexShrink: 0,
+                        display: "flex",
+                        alignItems: "center",
+                        justifyContent: "center",
+                        padding: "0 16px",
+                      }}
+                    >
+                      <Image
+                        src={logo}
+                        alt="Community Partner Logo"
+                        width={160}
+                        height={80}
+                        className="object-contain"
+                        style={{ maxHeight: 72, width: "auto" }}
+                      />
+                    </div>
+                  ),
+                )}
+              </div>
+            </div> */}
+            <div
+              className="flex flex-wrap  gap-12  pb-20"
+              data-animate
+              data-anim="fade"
+              data-delay="0"
+            >
+              {communityPartnerLogos.map((logo, i) => (
+                <div
+                  key={`community-${i}`}
+                  className="flex items-center justify-center"
+                >
+                  <Image
+                    src={logo}
+                    alt="Community Partner Logo"
+                    width={160}
+                    height={80}
+                    className="object-contain"
+                    style={{ maxHeight: 72, width: "auto" }}
+                  />
+                </div>
+              ))}
+            </div>
+            `{/* Industry Partners */}
             <h2
               className="sec-title"
               data-animate
@@ -2052,7 +2136,10 @@ export default function AboutCompany() {
               data-anim="fade"
               data-delay="0"
             >
-              <div className="marquee-track">
+              <div
+                className="marquee-track"
+                style={{ animationDuration: "132s" }}
+              >
                 {[...industryPartnerLogos, ...industryPartnerLogos].map(
                   (logo, i) => (
                     <div
@@ -2078,7 +2165,6 @@ export default function AboutCompany() {
                 )}
               </div>
             </div>
-
             {/* University Partners */}
             <h2
               className="sec-title"

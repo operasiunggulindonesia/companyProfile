@@ -48,6 +48,25 @@ const openings = [
       "Familiar with Instagram and LinkedIn",
     ],
   },
+  {
+    id: 4,
+    title: "Marketing Intern",
+    type: "Paid Internship",
+    location: "On-site / Surabaya",
+    department: "Marketing & Creative",
+    comingSoon: false,
+    desc: "Support LeanCore Consulting's marketing activities through market research, digital marketing campaigns, partnership development, event promotion, and lead generation to strengthen brand awareness and support business growth.",
+    requirements: [
+      "Currently pursuing or recently graduated with a degree in Marketing, Business Management, Communication, or a related field.",
+      "Interested in B2B marketing, digital marketing, and business development",
+      "Good communication, interpersonal, and presentation skills.",
+      "Familiar with social media platforms, especially Instagram and LinkedIn.",
+      "Able to conduct market research, identify potential clients, and support lead generation activities.",
+      "Basic knowledge of Canva and Microsoft Office or Google Workspace.",
+      "Strong organizational skills, proactive attitude, and willingness to learn.",
+      "Able to work independently as well as collaboratively in a team.",
+    ],
+  },
 ];
 
 const values = [
@@ -402,11 +421,12 @@ export default function careerPage() {
         .job-details {
           overflow: hidden;
           max-height: 0;
-          transition: max-height 0.35s ease, opacity 0.3s ease, margin-top 0.3s;
+          transition: max-height 0.5s ease, opacity 0.3s ease, margin-top 0.3s;
           opacity: 0;
         }
+
         .job-card.open .job-details {
-          max-height: 400px;
+          max-height: 1000px;
           opacity: 1;
           margin-top: 16px;
         }
