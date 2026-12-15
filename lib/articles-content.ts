@@ -25,6 +25,377 @@ export interface ArticleContent {
 
 export const articlesContent: ArticleContent[] = [
   {
+    slug: "leancore-consulting-national-logistics-community-mou-2026",
+    image: "/article/article5.jpg",
+    category: "COMPANY NEWS",
+    date: "December 2026",
+    readTime: "4 min read",
+    title:
+      "LeanCore Consulting Jalin Kemitraan Strategis dengan National Logistics Community (NLC)",
+    excerpt:
+      "LeanCore Consulting resmi menjalin kemitraan strategis dengan National Logistics Community (NLC) melalui penandatanganan Nota Kesepahaman (MoU). Kerja sama ini bertujuan memperkuat ekosistem logistik dan supply chain di Indonesia melalui pengembangan kompetensi profesional, pertukaran pengetahuan, perluasan jejaring industri, serta penyelenggaraan berbagai program kolaboratif.",
+    author: "LeanCore Consulting",
+    authorRole: "Corporate News",
+    body: [
+      {
+        type: "paragraph",
+        text: "Industri logistik dan supply chain memiliki peran penting dalam mendukung pertumbuhan ekonomi serta konektivitas bisnis di Indonesia. Seiring dengan perkembangan kebutuhan industri, penguatan kompetensi sumber daya manusia, peningkatan kinerja operasional, dan kolaborasi antar-pemangku kepentingan menjadi aspek penting dalam mendorong kemajuan sektor ini.",
+      },
+      {
+        type: "paragraph",
+        text: "Sebagai bagian dari upaya tersebut, LeanCore Consulting (LCC) resmi menjalin kemitraan strategis dengan National Logistics Community (NLC) melalui penandatanganan Nota Kesepahaman (Memorandum of Understanding/MoU) tentang Kemitraan Strategis dalam Pengembangan Ekosistem Logistik dan Supply Chain Management.",
+      },
+      {
+        type: "image",
+        src: "/NLC.jpg",
+        alt: "Foto bersama pada acara National Logistics Community",
+        caption:
+          "Dokumentasi bersama National Logistics Community (NLC) dalam rangkaian kegiatan 4th Anniversary NLC.",
+      },
+      {
+        type: "heading",
+        text: "Membangun Kemitraan Strategis untuk Pengembangan Industri",
+      },
+      {
+        type: "paragraph",
+        text: "Kemitraan ini mempertemukan jaringan industri dan komunitas yang dimiliki NLC dengan kompetensi profesional LeanCore Consulting dalam bidang konsultasi, pelatihan, sertifikasi profesional, serta pengembangan kinerja organisasi.",
+      },
+      {
+        type: "paragraph",
+        text: "National Logistics Community (NLC) merupakan asosiasi berbadan hukum yang mewadahi para pengusaha logistik dari berbagai wilayah di Indonesia, termasuk pelaku usaha mikro, kecil, dan menengah (UMKM) di bidang pengiriman, transportasi, dan distribusi. NLC memiliki tujuan untuk memperkuat kolaborasi, memberdayakan UMKM logistik, membangun jaringan rekanan lokal, serta mendorong integrasi ekosistem logistik Indonesia.",
+      },
+      {
+        type: "paragraph",
+        text: "Sementara itu, LeanCore Consulting yang beroperasi di bawah PT Operasi Unggul Indonesia memiliki kompetensi dalam bidang konsultasi, pelatihan, sertifikasi profesional, dan pengembangan kinerja organisasi, khususnya pada sektor logistik dan supply chain management.",
+      },
+      {
+        type: "paragraph",
+        text: "Melalui kemitraan ini, kedua organisasi berkomitmen untuk mengintegrasikan jejaring industri dan keahlian profesional melalui kolaborasi yang setara, saling melengkapi, dan berkelanjutan.",
+      },
+      {
+        type: "heading",
+        text: "Memperluas Pengembangan Kompetensi dan Pertukaran Pengetahuan",
+      },
+      {
+        type: "paragraph",
+        text: "Salah satu fokus utama kerja sama ini adalah pengembangan kompetensi profesional bagi para pelaku industri logistik dan supply chain. Kedua pihak akan mendorong berbagai program pengembangan kapasitas, seperti pelatihan, workshop, seminar, webinar, sertifikasi profesional, serta kegiatan pembelajaran lainnya.",
+      },
+      {
+        type: "paragraph",
+        text: "Dalam kolaborasi ini, LeanCore Consulting berkontribusi melalui pengembangan program pembelajaran dan peningkatan kompetensi yang disesuaikan dengan kebutuhan industri. Sementara itu, NLC berperan dalam memfasilitasi keterlibatan anggota komunitas serta para pemangku kepentingan industri yang relevan.",
+      },
+      {
+        type: "paragraph",
+        text: "Kerja sama ini juga membuka kesempatan bagi anggota aktif NLC untuk memperoleh manfaat khusus dalam mengakses program pengembangan kompetensi LeanCore Consulting, termasuk program pelatihan dan sertifikasi profesional tertentu. Besaran manfaat, periode berlaku, dan persyaratan keikutsertaan akan ditetapkan berdasarkan ketentuan program yang disepakati bersama.",
+      },
+      {
+        type: "paragraph",
+        text: "Selain itu, kedua pihak mendorong pertukaran pengetahuan dan pengalaman praktis melalui keterlibatan pengurus, anggota, tenaga ahli, serta praktisi sebagai pembicara, narasumber, panelis, maupun tenaga ahli dalam berbagai kegiatan kolaboratif.",
+      },
+      {
+        type: "heading",
+        text: "Memperkuat Jejaring Industri dan Peluang Kolaborasi",
+      },
+      {
+        type: "paragraph",
+        text: "Tidak hanya berfokus pada pengembangan kompetensi, kemitraan ini juga diarahkan untuk memperkuat jejaring profesional serta membuka peluang kolaborasi antara perusahaan logistik, komunitas bisnis, institusi, dan berbagai pemangku kepentingan lainnya.",
+      },
+      {
+        type: "paragraph",
+        text: "Melalui dukungan promosi timbal balik, penyelenggaraan kegiatan industri bersama, serta inisiatif networking profesional, kedua organisasi berupaya meningkatkan visibilitas sekaligus menciptakan peluang yang lebih luas untuk pertukaran pengetahuan dan pengembangan bisnis.",
+      },
+      {
+        type: "paragraph",
+        text: "Kolaborasi ini juga mencakup identifikasi kebutuhan industri, tantangan operasional, peluang inovasi, serta pertukaran praktik terbaik yang dapat mendukung peningkatan kinerja organisasi secara berkelanjutan.",
+      },
+      {
+        type: "image",
+        src: "/article/article5.jpg",
+        alt: "Penandatanganan Nota Kesepahaman antara LeanCore Consulting dan National Logistics Community",
+        caption:
+          "Penandatanganan Nota Kesepahaman (MoU) antara LeanCore Consulting dan National Logistics Community sebagai bentuk komitmen kemitraan strategis.",
+      },
+      {
+        type: "heading",
+        text: "Kemitraan dengan Komitmen Jangka Panjang",
+      },
+      {
+        type: "paragraph",
+        text: "Nota Kesepahaman ini berlaku selama lima tahun sejak tanggal penandatanganan dan dapat diperpanjang berdasarkan kesepakatan tertulis kedua belah pihak. Dalam pelaksanaannya, kedua organisasi juga akan melakukan evaluasi secara berkala terhadap realisasi program kolaborasi, pengembangan kompetensi, dukungan promosi timbal balik, serta perluasan jejaring industri.",
+      },
+      {
+        type: "paragraph",
+        text: "Kerangka kerja sama jangka panjang ini mencerminkan komitmen bersama LeanCore Consulting dan NLC untuk membangun kemitraan yang berkelanjutan serta memberikan nilai tambah bagi komunitas dan industri logistik secara lebih luas.",
+      },
+      // {
+      //   type: "table",
+      //   headers: ["Informasi", "Keterangan"],
+      //   rows: [
+      //     [
+      //       "Nama Kerja Sama",
+      //       "Kemitraan Strategis LeanCore Consulting dan NLC",
+      //     ],
+      //     ["Pihak Pertama", "National Logistics Community (NLC)"],
+      //     ["Pihak Kedua", "PT Operasi Unggul Indonesia (LeanCore Consulting)"],
+      //     ["Perwakilan NLC", "Dr. Angga Purnama – Ketua Umum NLC"],
+      //     [
+      //       "Perwakilan LeanCore",
+      //       "Timotius Febry Christian Wahyu Sutrisno – Direktur",
+      //     ],
+      //     ["Tanggal MoU", "10 Desember 2026"],
+      //     ["Masa Berlaku", "5 Tahun"],
+      //   ],
+      // },
+      {
+        type: "heading",
+        text: "Melangkah Bersama untuk Masa Depan Industri Logistik",
+      },
+      {
+        type: "paragraph",
+        text: "Terjalinnya kemitraan strategis antara LeanCore Consulting dan National Logistics Community menjadi salah satu langkah dalam memperkuat kompetensi profesional dan kolaborasi di dalam ekosistem logistik dan supply chain Indonesia.",
+      },
+      {
+        type: "paragraph",
+        text: "Dengan menggabungkan kekuatan jejaring industri dan keahlian profesional, kedua organisasi berkomitmen untuk menghadirkan program pengembangan yang relevan, memfasilitasi pertukaran pengetahuan, serta mendukung para profesional dan perusahaan logistik dalam menghadapi berbagai tantangan industri yang terus berkembang.",
+      },
+      {
+        type: "paragraph",
+        text: "LeanCore Consulting menyambut baik kemitraan ini dan berharap dapat terus berkolaborasi dengan NLC dalam menghadirkan berbagai inisiatif yang berdampak nyata bagi pengembangan sumber daya manusia, peningkatan kinerja organisasi, serta kemajuan industri logistik dan supply chain di Indonesia.",
+      },
+      {
+        type: "quote",
+        text: "Kolaborasi yang lebih kuat, kompetensi yang lebih baik, dan ekosistem logistik serta supply chain yang lebih kompetitif.",
+      },
+    ],
+  },
+
+  {
+    slug: "leancore-consulting-universitas-trunojoyo-madura-kerja-sama-strategis-2026",
+    image: "/article/article6.jpeg",
+    category: "COMPANY NEWS",
+    date: "December 2026",
+    readTime: "4 min read",
+    title:
+      "LeanCore Consulting Jalin Kerja Sama Strategis dengan Universitas Trunojoyo Madura untuk Pengembangan Kompetensi Mahasiswa",
+    excerpt:
+      "LeanCore Consulting resmi menjalin kerja sama dengan Universitas Trunojoyo Madura (UTM) melalui penandatanganan Memorandum of Understanding (MoU) di kantor LeanCore Consulting. Kolaborasi ini membuka peluang pengembangan kompetensi mahasiswa melalui program magang, workshop, pelatihan profesional, serta berbagai kegiatan kolaboratif untuk memperkuat hubungan antara dunia pendidikan dan industri.",
+    author: "LeanCore Consulting",
+    authorRole: "Corporate News",
+    body: [
+      {
+        type: "paragraph",
+        text: "Kolaborasi antara dunia pendidikan dan industri memiliki peran penting dalam mempersiapkan sumber daya manusia yang kompeten dan siap menghadapi dinamika dunia kerja. Selain memperoleh pengetahuan akademis, mahasiswa juga membutuhkan kesempatan untuk mengembangkan keterampilan praktis, memahami proses bisnis, serta mendapatkan pengalaman langsung dalam lingkungan profesional.",
+      },
+      {
+        type: "paragraph",
+        text: "Sebagai bagian dari upaya mendukung pengembangan sumber daya manusia tersebut, LeanCore Consulting (LCC) resmi menjalin kerja sama dengan Universitas Trunojoyo Madura (UTM) melalui penandatanganan Memorandum of Understanding (MoU) yang dilaksanakan di kantor LeanCore Consulting.",
+      },
+      {
+        type: "image",
+        src: "/article/article6.jpeg",
+        alt: "Penandatanganan MoU antara LeanCore Consulting dan Universitas Trunojoyo Madura",
+        caption: "",
+      },
+      {
+        type: "heading",
+        text: "Membangun Sinergi antara Dunia Pendidikan dan Industri",
+      },
+      {
+        type: "paragraph",
+        text: "Kerja sama ini menjadi langkah awal dalam membangun hubungan kolaboratif antara LeanCore Consulting dan Universitas Trunojoyo Madura, khususnya dalam mendukung pengembangan kompetensi mahasiswa serta memperluas keterhubungan antara pembelajaran akademis dan kebutuhan dunia industri.",
+      },
+      {
+        type: "paragraph",
+        text: "Melalui kolaborasi ini, kedua pihak memiliki peluang untuk mengembangkan berbagai kegiatan yang tidak hanya berorientasi pada peningkatan pengetahuan, tetapi juga memberikan pengalaman praktis dan pemahaman mengenai tantangan serta kebutuhan di lingkungan kerja profesional.",
+      },
+      {
+        type: "paragraph",
+        text: "LeanCore Consulting merupakan perusahaan yang bergerak dalam bidang konsultasi, pelatihan, sertifikasi profesional, dan pengembangan kinerja organisasi. Dengan pengalaman dan kompetensi di berbagai bidang manajemen dan operasional, LeanCore Consulting memiliki ruang untuk berkontribusi dalam mendukung proses pembelajaran serta pengembangan keterampilan mahasiswa.",
+      },
+      {
+        type: "paragraph",
+        text: "Sementara itu, Universitas Trunojoyo Madura sebagai institusi pendidikan tinggi memiliki peran dalam mempersiapkan mahasiswa melalui pendidikan dan pengembangan kapasitas akademis. Sinergi antara kedua pihak diharapkan dapat menciptakan kesempatan pembelajaran yang lebih dekat dengan kebutuhan dan perkembangan dunia industri.",
+      },
+      {
+        type: "heading",
+        text: "Membuka Peluang Magang dan Pengalaman Kerja Profesional",
+      },
+      {
+        type: "paragraph",
+        text: "Salah satu bentuk kolaborasi yang menjadi perhatian dalam kerja sama ini adalah pengembangan program magang bagi mahasiswa. Program ini memberikan kesempatan bagi mahasiswa untuk mengenal lingkungan kerja profesional, memahami proses bisnis, serta mengembangkan keterampilan melalui keterlibatan dalam aktivitas dan proyek sesuai dengan kebutuhan organisasi.",
+      },
+      {
+        type: "paragraph",
+        text: "Sejalan dengan terjalinnya kerja sama tersebut, sejumlah mahasiswa Universitas Trunojoyo Madura juga telah menunjukkan minat dengan mendaftarkan diri untuk mengikuti program magang di LeanCore Consulting. Hal ini menjadi langkah awal yang positif dalam membuka kesempatan bagi mahasiswa untuk memperoleh pengalaman praktis sekaligus mengenal lebih dekat aktivitas profesional di lingkungan perusahaan.",
+      },
+      {
+        type: "paragraph",
+        text: "Melalui pengalaman magang, mahasiswa diharapkan dapat mengembangkan kemampuan komunikasi, kerja sama tim, pemecahan masalah, serta keterampilan profesional lainnya. Selain itu, mahasiswa juga dapat menghubungkan pengetahuan yang diperoleh selama perkuliahan dengan penerapannya dalam aktivitas bisnis dan operasional perusahaan.",
+      },
+      {
+        type: "heading",
+        text: "Kolaborasi Workshop dan Pengembangan Kompetensi",
+      },
+      {
+        type: "paragraph",
+        text: "Selain membuka peluang magang, kerja sama ini juga memberikan ruang untuk penyelenggaraan berbagai kegiatan pengembangan kompetensi, seperti workshop, training, seminar, dan program pembelajaran profesional lainnya.",
+      },
+      {
+        type: "paragraph",
+        text: "Kegiatan tersebut dapat dirancang untuk memberikan wawasan dan keterampilan praktis yang relevan dengan kebutuhan mahasiswa maupun perkembangan dunia industri. Beberapa bidang yang berpotensi dikembangkan melalui kolaborasi ini meliputi manajemen bisnis, operational excellence, supply chain management, project management, business analysis, serta kompetensi profesional lainnya.",
+      },
+      {
+        type: "paragraph",
+        text: "Melalui keterlibatan praktisi dan tenaga profesional, mahasiswa juga berkesempatan memperoleh perspektif yang lebih luas mengenai penerapan konsep dan teori dalam aktivitas bisnis sehari-hari. Dengan demikian, proses pembelajaran dapat menjadi lebih aplikatif dan memberikan gambaran nyata mengenai kebutuhan kompetensi di dunia kerja.",
+      },
+      {
+        type: "heading",
+        text: "Mendorong Kolaborasi Akademik dan Profesional yang Berkelanjutan",
+      },
+      {
+        type: "paragraph",
+        text: "Kemitraan antara LeanCore Consulting dan Universitas Trunojoyo Madura diharapkan dapat berkembang melalui berbagai inisiatif yang memberikan manfaat bagi kedua pihak. Tidak hanya terbatas pada program magang dan pelatihan, kerja sama ini juga membuka peluang untuk pengembangan kegiatan akademik-profesional, pertukaran pengetahuan, keterlibatan praktisi dalam kegiatan pembelajaran, serta berbagai bentuk kolaborasi lainnya.",
+      },
+      {
+        type: "paragraph",
+        text: "Kolaborasi antara institusi pendidikan dan dunia industri menjadi salah satu pendekatan penting dalam menciptakan sumber daya manusia yang tidak hanya memiliki landasan pengetahuan yang kuat, tetapi juga mampu menerapkan kompetensinya dalam menghadapi tantangan profesional.",
+      },
+      {
+        type: "image",
+        src: "/article/article-utm-2.png",
+        alt: "Universitas Trunojoyo Madura",
+        caption: "Universitas Trunojoyo Madura",
+      },
+      {
+        type: "heading",
+        text: "Mempersiapkan Generasi Profesional yang Kompeten",
+      },
+      {
+        type: "paragraph",
+        text: "Terjalinnya kerja sama dengan Universitas Trunojoyo Madura menjadi salah satu langkah LeanCore Consulting dalam memperluas kolaborasi dengan institusi pendidikan serta mendukung terciptanya hubungan yang lebih erat antara dunia akademis dan industri.",
+      },
+      {
+        type: "paragraph",
+        text: "Melalui kesempatan magang, workshop, training, dan berbagai program pengembangan kompetensi, mahasiswa diharapkan dapat memperoleh pengalaman dan keterampilan yang menjadi bekal dalam menghadapi tantangan dunia kerja yang semakin dinamis.",
+      },
+      {
+        type: "paragraph",
+        text: "LeanCore Consulting menyambut baik terjalinnya kerja sama ini dan berharap kemitraan bersama Universitas Trunojoyo Madura dapat terus berkembang menjadi kolaborasi yang produktif, berkelanjutan, serta memberikan kontribusi nyata bagi pengembangan kompetensi mahasiswa dan peningkatan kualitas sumber daya manusia di Indonesia.",
+      },
+      {
+        type: "quote",
+        text: "Bridging Education and Industry Through Collaboration, Experience, and Professional Development.",
+      },
+    ],
+  },
+
+  {
+    slug: "leancore-consulting-universitas-universal-batam-mou-2026",
+    image: "/article/article7.jpg",
+    category: "COMPANY NEWS",
+    date: "December 2026",
+    readTime: "3 min read",
+    title:
+      "LeanCore Consulting Jalin Kemitraan Strategis dengan Universitas Universal Batam",
+    excerpt:
+      "LeanCore Consulting resmi menjalin kerja sama strategis dengan Universitas Universal (UVers), Batam, melalui penandatanganan Memorandum of Understanding (MoU). Kemitraan ini membuka peluang kolaborasi antara dunia pendidikan dan industri melalui pengembangan kompetensi, workshop, training, seminar, serta berbagai kegiatan berbagi pengetahuan dan pengalaman profesional.",
+    author: "LeanCore Consulting",
+    authorRole: "Corporate News",
+    body: [
+      {
+        type: "paragraph",
+        text: "Kolaborasi antara institusi pendidikan dan dunia industri memiliki peran penting dalam mendukung pengembangan sumber daya manusia yang kompeten dan adaptif terhadap perubahan. Keterhubungan antara pengetahuan akademis dan praktik profesional dapat membuka ruang pembelajaran yang lebih luas serta memberikan wawasan mengenai kebutuhan dan perkembangan dunia kerja.",
+      },
+      {
+        type: "paragraph",
+        text: "Sebagai bagian dari upaya memperluas jejaring kolaborasi tersebut, LeanCore Consulting (LCC) resmi menjalin kemitraan strategis dengan Universitas Universal (UVers), Batam, melalui penandatanganan Memorandum of Understanding (MoU). Kerja sama ini menjadi langkah awal dalam membangun hubungan kolaboratif antara kedua institusi untuk mendukung pengembangan kompetensi dan pertukaran pengetahuan.",
+      },
+      {
+        type: "image",
+        src: "/article/article7.jpg",
+        alt: "Universitas Universal Batam",
+        caption: "",
+      },
+      {
+        type: "heading",
+        text: "Membangun Sinergi antara Akademisi dan Praktisi Industri",
+      },
+      {
+        type: "paragraph",
+        text: "Kemitraan antara LeanCore Consulting dan Universitas Universal menjadi salah satu bentuk upaya untuk memperkuat hubungan antara dunia akademis dan industri. Melalui kerja sama ini, kedua pihak memiliki kesempatan untuk saling berbagi pengetahuan, pengalaman, serta keahlian dalam mendukung pengembangan sumber daya manusia.",
+      },
+      {
+        type: "paragraph",
+        text: "LeanCore Consulting merupakan perusahaan yang bergerak dalam bidang konsultasi, pelatihan, sertifikasi profesional, dan pengembangan kinerja organisasi. Dengan kompetensi di bidang manajemen, operasional, bisnis, dan supply chain management, LeanCore Consulting memiliki pengalaman praktis yang dapat menjadi bagian dari berbagai kegiatan kolaboratif bersama institusi pendidikan.",
+      },
+      {
+        type: "paragraph",
+        text: "Sementara itu, Universitas Universal sebagai institusi pendidikan tinggi di Batam menjadi mitra dalam membuka ruang kolaborasi yang menghubungkan lingkungan akademis dengan kebutuhan dan perkembangan dunia industri.",
+      },
+      {
+        type: "heading",
+        text: "Membuka Peluang Pengembangan Kompetensi dan Pembelajaran Profesional",
+      },
+      {
+        type: "paragraph",
+        text: "Salah satu peluang kerja sama yang dapat dikembangkan adalah penyelenggaraan berbagai program peningkatan kompetensi, seperti workshop, training, seminar, webinar, dan kegiatan pembelajaran profesional lainnya.",
+      },
+      {
+        type: "paragraph",
+        text: "Berbagai kegiatan tersebut dapat dirancang untuk memberikan wawasan dan keterampilan praktis yang relevan dengan kebutuhan mahasiswa, tenaga pendidik, maupun pemangku kepentingan lainnya. Bidang pengembangan yang berpotensi menjadi bagian dari kolaborasi ini antara lain business management, operational excellence, supply chain management, project management, business analysis, serta pengembangan kompetensi profesional lainnya.",
+      },
+      {
+        type: "paragraph",
+        text: "Melalui keterlibatan praktisi dan tenaga ahli dari LeanCore Consulting, kegiatan kolaboratif diharapkan dapat memberikan perspektif yang lebih luas mengenai penerapan konsep manajemen dan bisnis dalam lingkungan profesional. Dengan demikian, pengetahuan akademis dapat diperkaya melalui pengalaman dan praktik yang relevan dengan kebutuhan industri.",
+      },
+      {
+        type: "heading",
+        text: "Memperluas Ruang Kolaborasi dan Pertukaran Pengetahuan",
+      },
+      {
+        type: "paragraph",
+        text: "Selain pengembangan kompetensi, kemitraan ini juga membuka peluang untuk berbagai bentuk kolaborasi lainnya, termasuk kegiatan akademik-profesional, diskusi industri, pertukaran pengetahuan, serta keterlibatan praktisi dalam kegiatan pembelajaran.",
+      },
+      {
+        type: "paragraph",
+        text: "Kolaborasi tersebut diharapkan dapat menjadi sarana untuk mempertemukan perspektif akademisi dan praktisi dalam memahami berbagai tantangan serta perkembangan dunia bisnis dan industri. Melalui interaksi dan pertukaran pengalaman, kedua pihak memiliki kesempatan untuk mengembangkan kegiatan yang relevan dan memberikan manfaat bersama.",
+      },
+      {
+        type: "heading",
+        text: "Membangun Kemitraan yang Berkelanjutan",
+      },
+      {
+        type: "paragraph",
+        text: "Terjalinnya kerja sama antara LeanCore Consulting dan Universitas Universal menjadi langkah awal dalam membangun hubungan kelembagaan yang saling mendukung. Melalui komunikasi dan koordinasi antara kedua pihak, berbagai peluang kolaborasi dapat terus diidentifikasi dan dikembangkan sesuai dengan kebutuhan serta kapasitas masing-masing institusi.",
+      },
+      {
+        type: "paragraph",
+        text: "Kemitraan ini juga menjadi kesempatan untuk memperluas keterlibatan LeanCore Consulting dalam lingkungan akademis sekaligus mendukung institusi pendidikan dalam memperoleh perspektif praktis dari dunia industri. Sinergi tersebut diharapkan dapat menciptakan kegiatan yang tidak hanya memberikan nilai tambah bagi mahasiswa, tetapi juga memperkuat hubungan profesional antara kedua institusi.",
+      },
+      {
+        type: "heading",
+        text: "Melangkah Bersama dalam Pengembangan Sumber Daya Manusia",
+      },
+      {
+        type: "paragraph",
+        text: "Kerja sama dengan Universitas Universal Batam mencerminkan pentingnya sinergi antara dunia pendidikan dan industri dalam menghadapi kebutuhan kompetensi yang terus berkembang. Melalui berbagai peluang kolaborasi yang dapat dikembangkan, kedua institusi diharapkan mampu menciptakan kegiatan yang mendukung peningkatan pengetahuan, keterampilan, dan kesiapan sumber daya manusia.",
+      },
+      {
+        type: "paragraph",
+        text: "LeanCore Consulting menyambut baik terjalinnya kemitraan ini sebagai bagian dari komitmen perusahaan untuk memperluas kolaborasi dengan institusi pendidikan dan berkontribusi dalam pengembangan kompetensi profesional.",
+      },
+      {
+        type: "paragraph",
+        text: "Ke depan, LeanCore Consulting berharap kemitraan bersama Universitas Universal dapat terus berkembang melalui berbagai program yang produktif dan berkelanjutan, sekaligus memberikan kontribusi positif bagi dunia pendidikan dan industri.",
+      },
+      {
+        type: "quote",
+        text: "Strengthening Education and Industry Collaboration Through Knowledge, Expertise, and Professional Development.",
+      },
+    ],
+  },
+
+  {
     slug: "prof-timotius-febry-christian-nominasi-logisym-awards-2026",
     image: "/article/article4.png",
     category: "COMPANY NEWS",
