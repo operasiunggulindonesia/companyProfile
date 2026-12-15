@@ -261,12 +261,6 @@ export const articlesContent: ArticleContent[] = [
         text: "Kolaborasi antara institusi pendidikan dan dunia industri menjadi salah satu pendekatan penting dalam menciptakan sumber daya manusia yang tidak hanya memiliki landasan pengetahuan yang kuat, tetapi juga mampu menerapkan kompetensinya dalam menghadapi tantangan profesional.",
       },
       {
-        type: "image",
-        src: "/article/article-utm-2.png",
-        alt: "Universitas Trunojoyo Madura",
-        caption: "Universitas Trunojoyo Madura",
-      },
-      {
         type: "heading",
         text: "Mempersiapkan Generasi Profesional yang Kompeten",
       },
