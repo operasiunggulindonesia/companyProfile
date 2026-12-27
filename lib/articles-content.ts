@@ -25,9 +25,99 @@ export interface ArticleContent {
 
 export const articlesContent: ArticleContent[] = [
   {
+    slug: "timotius-febry-christian-world-top-5-percent-scholar-2026",
+    image: "/article/article8.jpg",
+    category: "ACHIEVEMENTS & RECOGNITION",
+    date: "December 2026",
+    readTime: "4 min read",
+    title:
+      "Prof. Timotius Febry Christian Raih Pengakuan World Top 5% Scholar 2026",
+    excerpt:
+      "Prof. Timotius Febry Christian Wahyu Sutrisno meraih pengakuan World Top 5% Scholar 2026 dari ScholarlyIndex dalam bidang Business, Management and Decision Sciences. Pengakuan ini menempatkan profil akademiknya dalam kategori 5% teratas dunia pada bidang keilmuan tersebut berdasarkan ScholarlyIndex 2026 Official Edition.",
+    author: "LeanCore Consulting",
+    authorRole: "Corporate News",
+    body: [
+      {
+        type: "paragraph",
+        text: "Perkembangan ilmu pengetahuan dan penelitian akademik memiliki peran penting dalam mendorong inovasi, pengambilan keputusan, serta peningkatan kualitas praktik profesional di berbagai sektor industri. Kontribusi akademisi melalui publikasi ilmiah dan penelitian menjadi salah satu bagian penting dalam memperluas wawasan serta menghasilkan pengetahuan yang dapat memberikan dampak bagi masyarakat.",
+      },
+      {
+        type: "paragraph",
+        text: "Sebuah pencapaian membanggakan diraih oleh Prof. Timotius Febry Christian Wahyu Sutrisno melalui pengakuan internasional sebagai World Top 5% Scholar 2026 dalam bidang Business, Management and Decision Sciences. Pengakuan ini tercantum dalam ScholarlyIndex 2026 Official Edition yang diterbitkan oleh ScholarlyIndex melalui program Top1000 Scholar.",
+      },
+      {
+        type: "image",
+        src: "/top5scholar.jpeg",
+        alt: "Sertifikat World Top 5% Scholar 2026 Prof. Timotius Febry Christian",
+        caption:
+          "Sertifikat pengakuan World Top 5% Scholar 2026 dari ScholarlyIndex dalam bidang Business, Management and Decision Sciences.",
+      },
+      {
+        type: "heading",
+        text: "Pengakuan dalam Kategori World Top 5% Scholar",
+      },
+      {
+        type: "paragraph",
+        text: "Berdasarkan sertifikat resmi yang diterbitkan pada 26 Desember 2026, profil akademik Prof. Timotius tercatat dalam kategori World Top 5% Scholar pada bidang Business, Management and Decision Sciences. Pengakuan tersebut merupakan bagian dari ScholarlyIndex 2026 Official Edition dengan periode pengukuran data hingga 31 Desember 2025.",
+      },
+      {
+        type: "paragraph",
+        text: "Dalam sertifikat tersebut, profil akademik beliau tercatat dengan afiliasi Universitas Ciputra. Pengakuan ini mencerminkan rekam jejak akademik yang terdokumentasi melalui sejumlah indikator publikasi dan dampak penelitian.",
+      },
+      {
+        type: "heading",
+        text: "Rekam Jejak Publikasi dan Dampak Penelitian",
+      },
+      {
+        type: "paragraph",
+        text: "Selain pengakuan dalam kategori World Top 5% Scholar, sertifikat ScholarlyIndex juga mencantumkan sejumlah indikator bibliometrik yang menggambarkan aktivitas publikasi dan dampak penelitian Prof. Timotius.",
+      },
+      {
+        type: "paragraph",
+        text: "Berdasarkan data yang tercantum dalam sertifikat, profil akademik beliau memiliki 164 Lifetime Citations, 67 Lifetime Works, Global H-Index sebesar 8, serta Self-Citation Rate sebesar 13,4%. Indikator-indikator tersebut menjadi bagian dari dokumentasi rekam jejak penelitian yang digunakan dalam pemeringkatan ScholarlyIndex.",
+      },
+      {
+        type: "heading",
+        text: "Menghubungkan Pengetahuan Akademik dengan Praktik Industri",
+      },
+      {
+        type: "paragraph",
+        text: "Bagi Prof. Timotius, pencapaian akademik tidak semata-mata berkaitan dengan peringkat, jumlah publikasi, maupun sitasi. Lebih dari itu, pengembangan ilmu pengetahuan memiliki nilai ketika mampu menghasilkan gagasan yang bermakna, menjembatani dunia akademik dengan kebutuhan industri, serta memberikan kontribusi bagi pengembangan generasi mendatang.",
+      },
+      {
+        type: "paragraph",
+        text: "Perspektif tersebut sejalan dengan pentingnya integrasi antara pendekatan akademik dan pengalaman praktis dalam menghadapi berbagai tantangan organisasi dan industri. Pengetahuan yang dikembangkan melalui penelitian dapat menjadi landasan dalam memahami permasalahan, mengevaluasi berbagai pendekatan, serta mendorong lahirnya solusi yang lebih terarah.",
+      },
+      {
+        type: "paragraph",
+        text: "Dalam konteks pengembangan profesional dan konsultasi bisnis, keterhubungan antara pengetahuan, pengalaman, dan inovasi menjadi aspek penting untuk mendukung peningkatan kompetensi serta kinerja organisasi secara berkelanjutan.",
+      },
+      {
+        type: "heading",
+        text: "Inspirasi untuk Terus Berkarya dan Berkontribusi",
+      },
+      {
+        type: "paragraph",
+        text: "Pencapaian ini menjadi salah satu tonggak penting dalam perjalanan akademik dan profesional Prof. Timotius. Pengakuan tersebut sekaligus menjadi motivasi untuk terus mengembangkan pengetahuan, mengeksplorasi berbagai peluang penelitian, serta memperluas kontribusi melalui kolaborasi antara dunia akademik dan industri.",
+      },
+      {
+        type: "paragraph",
+        text: "Bagi LeanCore Consulting, pencapaian ini menjadi pengingat akan pentingnya budaya pembelajaran, pengembangan kompetensi, dan inovasi dalam menghadirkan solusi yang relevan bagi kebutuhan organisasi dan industri. Integrasi antara wawasan akademik dan penerapan praktis merupakan salah satu pendekatan yang dapat mendukung terciptanya nilai tambah secara berkelanjutan.",
+      },
+      {
+        type: "paragraph",
+        text: "LeanCore Consulting menyampaikan apresiasi atas pencapaian Prof. Timotius Febry Christian Wahyu Sutrisno sebagai World Top 5% Scholar 2026. Semoga pengakuan ini menjadi dorongan untuk terus berkarya, mengembangkan ilmu pengetahuan, dan memberikan kontribusi yang semakin luas bagi masyarakat.",
+      },
+      {
+        type: "quote",
+        text: "From Indonesia, contributing to the world through knowledge and research.",
+      },
+    ],
+  },
+  {
     slug: "leancore-consulting-national-logistics-community-mou-2026",
     image: "/article/article5.jpg",
-    category: "COMPANY NEWS",
+    category: "PARTNERSHIP & COLLABORATION",
     date: "December 2026",
     readTime: "4 min read",
     title:
@@ -172,7 +262,7 @@ export const articlesContent: ArticleContent[] = [
   {
     slug: "leancore-consulting-universitas-trunojoyo-madura-kerja-sama-strategis-2026",
     image: "/article/article6.jpeg",
-    category: "COMPANY NEWS",
+    category: "PARTNERSHIP & COLLABORATION",
     date: "December 2026",
     readTime: "4 min read",
     title:
@@ -286,7 +376,7 @@ export const articlesContent: ArticleContent[] = [
   {
     slug: "leancore-consulting-universitas-universal-batam-mou-2026",
     image: "/article/article7.jpg",
-    category: "COMPANY NEWS",
+    category: "PARTNERSHIP & COLLABORATION",
     date: "December 2026",
     readTime: "3 min read",
     title:
@@ -392,7 +482,7 @@ export const articlesContent: ArticleContent[] = [
   {
     slug: "prof-timotius-febry-christian-nominasi-logisym-awards-2026",
     image: "/article/article4.png",
-    category: "COMPANY NEWS",
+    category: "ACHIEVEMENTS & RECOGNITION",
     date: "November 2026",
     readTime: "4 min read",
     title:
