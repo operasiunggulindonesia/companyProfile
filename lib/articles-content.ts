@@ -25,8 +25,75 @@ export interface ArticleContent {
 
 export const articlesContent: ArticleContent[] = [
   {
+    slug: "leancore-soroti-kesiapan-rantai-pasok-jelang-2027",
+    image: "/article/article10.jpeg",
+    category: "MEDIA COVERAGE",
+    date: "December 2026",
+    readTime: "3 min read",
+    title:
+      "Manufaktur dan Logistik Topang Seperempat Ekonomi Indonesia, Kesiapan Rantai Pasok Jadi Perhatian",
+    excerpt:
+      "Sektor manufaktur dan transportasi berkontribusi sebesar 25,46% terhadap ekonomi Indonesia pada kuartal III 2026. Di tengah pertumbuhan tersebut, Setijadi dari Supply Chain Indonesia dan Timotius Febry Christian dari LeanCore menyoroti kesiapan rantai pasok menjelang 2027.",
+    author: "LeanCore Consulting",
+    authorRole: "Corporate News",
+    body: [
+      {
+        type: "paragraph",
+        text: "Sektor manufaktur serta transportasi dan pergudangan menjadi salah satu penopang ekonomi Indonesia. Pada kuartal III 2026, kedua sektor tersebut berkontribusi sebesar 25,46% terhadap Produk Domestik Bruto (PDB). Berdasarkan data Badan Pusat Statistik (BPS), industri pengolahan tumbuh 5,87% secara tahunan, sedangkan sektor transportasi dan pergudangan mencatat pertumbuhan sebesar 8,03%.",
+      },
+      {
+        type: "paragraph",
+        text: "Melalui pemberitaannya, Supply Chain Indonesia (SCI) menyoroti bahwa pertumbuhan tersebut masih dihadapkan pada tantangan rantai pasok. Indeks Waktu Pengiriman Pemasok tercatat sebesar 49,08 atau berada pada zona kontraksi. Angka ini berbanding dengan indeks pesanan baru sebesar 54,72 dan indeks produksi sebesar 55,04 yang menunjukkan ekspansi.",
+      },
+      {
+        type: "heading",
+        text: "Tantangan Rantai Pasok Menjelang 2027",
+      },
+      {
+        type: "paragraph",
+        text: "Founder & CEO Supply Chain Indonesia (SCI), Setijadi, mengingatkan bahwa pertumbuhan sektor transportasi dan pergudangan belum sepenuhnya menggambarkan efisiensi logistik barang karena sektor tersebut juga mencakup angkutan penumpang. Oleh karena itu, peningkatan kinerja logistik perlu dilihat dari aspek yang lebih luas, termasuk kelancaran distribusi barang.",
+      },
+      {
+        type: "paragraph",
+        text: "Untuk menghadapi tantangan pada 2027, Setijadi mendorong pertukaran data jadwal, diversifikasi pasokan berbasis risiko, pemilihan moda transportasi yang efisien, serta penguatan konektivitas antarmoda dan kepastian layanan pada koridor industri.",
+      },
+      {
+        type: "heading",
+        text: "Perspektif LeanCore terhadap Kesiapan Operasional",
+      },
+      {
+        type: "paragraph",
+        text: "Founder & Director LeanCore Consulting, Timotius Febry Christian, turut menyoroti ketidaksesuaian antara kapasitas produksi dan kesiapan pasokan. Kondisi tersebut berisiko memicu perubahan jadwal, penambahan jam kerja, penumpukan barang dalam proses (work in progress), hingga antrean produksi apabila utilisasi mesin dipaksakan.",
+      },
+      {
+        type: "paragraph",
+        text: "Ia menyarankan perusahaan untuk memperkuat perencanaan penjualan dan operasional secara terintegrasi melalui Sales and Operations Planning (S&OP), pemeliharaan mesin, serta pengendalian kualitas sebelum melakukan ekspansi kapasitas.",
+      },
+      {
+        type: "paragraph",
+        text: "Berbagai pandangan tersebut menunjukkan bahwa pertumbuhan industri perlu diimbangi dengan kesiapan rantai pasok dan operasional. Koordinasi antara pemasok, kapasitas produksi, serta sistem distribusi menjadi bagian penting dalam menjaga kelancaran aktivitas industri menjelang 2027.",
+      },
+      {
+        type: "heading",
+        text: "Related Media Coverage",
+      },
+      {
+        type: "paragraph",
+        text: "Pemberitaan selengkapnya dapat dibaca melalui Supply Chain Indonesia dan Transportasi Media:",
+      },
+      {
+        type: "paragraph",
+        text: "Supply Chain Indonesia: https://supplychainindonesia.com/seperempat-ekonomi-ri-ditopang-pabrik-dan-logistik-tapi-ada-alarm-rantai-pasok-jelang-2027/",
+      },
+      {
+        type: "paragraph",
+        text: "Transportasi Media: https://transportasimedia.com/detail/22777/seperempat-ekonomi-ri-ditopang-pabrik-dan-logistik-tapi-ada-alarm-rantai-pasok-jelang-2027",
+      },
+    ],
+  },
+  {
     slug: "leancore-consulting-universitas-islam-kadiri-uniska-2026",
-    image: "/mou-kediri.jpeg",
+    image: "/article/article9.jpeg",
     category: "PARTNERSHIP & COLLABORATION",
     date: "December 2026",
     readTime: "4 min read",
@@ -47,7 +114,7 @@ export const articlesContent: ArticleContent[] = [
       },
       {
         type: "image",
-        src: "/mou-kediri.jpeg",
+        src: "/article/article9.jpeg",
         alt: "Dokumentasi kerja sama antara LeanCore Consulting dan Universitas Islam Kadiri Kediri",
         caption:
           "Dokumentasi kemitraan strategis antara LeanCore Consulting dan Universitas Islam Kadiri (UNISKA) Kediri.",
@@ -392,7 +459,6 @@ export const articlesContent: ArticleContent[] = [
       },
     ],
   },
-
   {
     slug: "leancore-consulting-universitas-trunojoyo-madura-kerja-sama-strategis-2026",
     image: "/article/article6.jpeg",
