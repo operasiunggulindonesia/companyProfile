@@ -25,6 +25,140 @@ export interface ArticleContent {
 
 export const articlesContent: ArticleContent[] = [
   {
+    slug: "leancore-consulting-universitas-islam-kadiri-uniska-2026",
+    image: "/mou-kediri.jpeg",
+    category: "PARTNERSHIP & COLLABORATION",
+    date: "December 2026",
+    readTime: "4 min read",
+    title:
+      "LeanCore Consulting Jalin Kemitraan Strategis dengan Universitas Islam Kadiri untuk Pengembangan Kompetensi dan Kolaborasi Industri",
+    excerpt:
+      "LeanCore Consulting menjalin kemitraan strategis dengan Universitas Islam Kadiri (UNISKA) Kediri melalui kolaborasi pengembangan kompetensi, program magang berbasis proyek, sertifikasi profesional, kegiatan akademik, serta riset industri. Kerja sama ini menjadi langkah untuk memperkuat hubungan antara dunia pendidikan dan industri dalam mempersiapkan sumber daya manusia yang kompeten dan siap menghadapi kebutuhan profesional.",
+    author: "LeanCore Consulting",
+    authorRole: "Corporate News",
+    body: [
+      {
+        type: "paragraph",
+        text: "Kolaborasi antara perguruan tinggi dan dunia industri memiliki peran penting dalam mempersiapkan sumber daya manusia yang kompeten dan mampu menghadapi perkembangan kebutuhan bisnis. Selain memperoleh pengetahuan akademis, mahasiswa juga membutuhkan kesempatan untuk mengembangkan keterampilan praktis, memahami permasalahan industri, serta memperoleh pengalaman yang relevan dengan lingkungan profesional.",
+      },
+      {
+        type: "paragraph",
+        text: "Sebagai bagian dari upaya memperkuat hubungan antara dunia pendidikan dan industri, LeanCore Consulting (LCC) menjalin kemitraan strategis dengan Universitas Islam Kadiri (UNISKA) Kediri. Kerja sama ini diarahkan pada pengembangan kompetensi sumber daya manusia, peningkatan kualitas pembelajaran, serta pembukaan peluang kolaborasi antara akademisi dan praktisi industri.",
+      },
+      {
+        type: "image",
+        src: "/mou-kediri.jpeg",
+        alt: "Dokumentasi kerja sama antara LeanCore Consulting dan Universitas Islam Kadiri Kediri",
+        caption:
+          "Dokumentasi kemitraan strategis antara LeanCore Consulting dan Universitas Islam Kadiri (UNISKA) Kediri.",
+      },
+      {
+        type: "heading",
+        text: "Membangun Sinergi antara Akademisi dan Praktisi Industri",
+      },
+      {
+        type: "paragraph",
+        text: "Kemitraan ini melibatkan ruang kolaborasi dengan Fakultas Teknik dan Fakultas Ekonomi Universitas Islam Kadiri. Kedua pihak memiliki peluang untuk mengembangkan berbagai kegiatan yang menghubungkan pengetahuan akademis dengan penerapan praktis di dunia industri.",
+      },
+      {
+        type: "paragraph",
+        text: "LeanCore Consulting merupakan perusahaan yang bergerak dalam bidang konsultasi, pelatihan, sertifikasi profesional, dan pengembangan kinerja organisasi. Dengan kompetensi dalam bidang manajemen, operasional, bisnis, serta logistics and supply chain management, LeanCore Consulting memiliki pengalaman praktis yang dapat mendukung berbagai kegiatan pembelajaran dan pengembangan profesional.",
+      },
+      {
+        type: "paragraph",
+        text: "Melalui kerja sama ini, mahasiswa dan tenaga pendidik diharapkan memperoleh kesempatan untuk mengenal lebih dekat praktik profesional, perkembangan industri, serta berbagai pendekatan penyelesaian masalah yang diterapkan dalam lingkungan bisnis.",
+      },
+      {
+        type: "heading",
+        text: "Membuka Peluang Program Magang dan Pembelajaran Berbasis Proyek",
+      },
+      {
+        type: "paragraph",
+        text: "Salah satu bentuk kolaborasi yang dikembangkan adalah program magang atau Merdeka Belajar Kampus Merdeka (MBKM) dengan durasi yang direncanakan selama tiga hingga enam bulan. Program ini diarahkan untuk memberikan pengalaman belajar langsung melalui keterlibatan mahasiswa dalam aktivitas profesional dan proyek yang relevan.",
+      },
+      {
+        type: "paragraph",
+        text: "Selain program magang reguler, kedua pihak juga membuka peluang pengembangan project-based internship, yaitu pendekatan pembelajaran yang melibatkan mahasiswa dalam pengerjaan proyek berdasarkan kebutuhan dan permasalahan nyata di dunia industri.",
+      },
+      {
+        type: "paragraph",
+        text: "Melalui pendekatan tersebut, mahasiswa berkesempatan untuk mempelajari proses bisnis, melakukan analisis permasalahan, mengembangkan alternatif solusi, serta memahami bagaimana suatu proyek dijalankan dalam lingkungan organisasi. Studi kasus yang relevan dengan proyek klien LeanCore Consulting juga berpotensi menjadi bagian dari pengalaman pembelajaran mahasiswa.",
+      },
+      {
+        type: "paragraph",
+        text: "Program ini diharapkan dapat membantu mahasiswa mengembangkan kemampuan analitis, pemecahan masalah, komunikasi, kerja sama tim, dan keterampilan profesional yang dibutuhkan dalam dunia kerja.",
+      },
+      {
+        type: "heading",
+        text: "Pengembangan Sertifikasi dan Kompetensi Profesional",
+      },
+      {
+        type: "paragraph",
+        text: "Selain pengembangan pengalaman praktis, kerja sama ini juga membuka peluang penyelenggaraan program sertifikasi profesional bagi mahasiswa, dosen, dan alumni Universitas Islam Kadiri.",
+      },
+      {
+        type: "paragraph",
+        text: "Program sertifikasi menjadi salah satu pendekatan untuk memperkuat kompetensi dan memberikan pengakuan terhadap pengetahuan serta keterampilan profesional. Melalui kolaborasi dengan LeanCore Consulting, pengembangan program sertifikasi dapat diarahkan pada bidang-bidang yang relevan dengan kebutuhan industri dan perkembangan profesi.",
+      },
+      {
+        type: "paragraph",
+        text: "Pengembangan kompetensi juga dapat dilakukan melalui berbagai kegiatan pembelajaran seperti workshop, training, seminar, dan program peningkatan keterampilan lainnya. Materi pembelajaran dapat mencakup business management, operational excellence, supply chain management, project management, business analysis, serta bidang profesional lainnya.",
+      },
+      {
+        type: "heading",
+        text: "Memperkuat Kolaborasi Akademik dan Pengembangan Pengetahuan",
+      },
+      {
+        type: "paragraph",
+        text: "Ruang lingkup kerja sama juga mencakup pengembangan kegiatan akademik melalui guest lecture, keterlibatan dosen praktisi, serta workshop yang menghadirkan pengalaman dan perspektif langsung dari dunia industri.",
+      },
+      {
+        type: "paragraph",
+        text: "Melalui keterlibatan praktisi LeanCore Consulting dalam kegiatan akademik, mahasiswa dapat memperoleh pemahaman yang lebih luas mengenai penerapan teori dalam praktik bisnis dan operasional. Di sisi lain, kolaborasi ini juga membuka kesempatan bagi tenaga pendidik untuk memperkaya proses pembelajaran melalui pertukaran pengalaman dengan praktisi industri.",
+      },
+      {
+        type: "paragraph",
+        text: "Selain kegiatan pembelajaran, kedua pihak juga memiliki peluang untuk mengembangkan riset industri dan kajian terapan. Pengembangan Consulting Lab atau Industry Lab menjadi salah satu gagasan kolaborasi yang dapat menghubungkan kegiatan akademik dengan kebutuhan penyelesaian permasalahan nyata di dunia bisnis dan industri.",
+      },
+      {
+        type: "paragraph",
+        text: "Melalui pendekatan tersebut, hasil pembelajaran dan penelitian diharapkan tidak hanya memberikan kontribusi akademis, tetapi juga memiliki relevansi terhadap peningkatan kinerja organisasi dan pengembangan praktik industri.",
+      },
+      {
+        type: "heading",
+        text: "Mendorong Kemitraan yang Berkelanjutan",
+      },
+      {
+        type: "paragraph",
+        text: "Kemitraan antara LeanCore Consulting dan Universitas Islam Kadiri menjadi langkah untuk membangun hubungan kolaboratif yang memberikan manfaat bagi kedua institusi. Berbagai peluang kegiatan dapat dikembangkan secara bertahap berdasarkan kebutuhan, kapasitas, dan kesepakatan bersama.",
+      },
+      {
+        type: "paragraph",
+        text: "Melalui sinergi ini, LeanCore Consulting berupaya memperluas kontribusi dalam pengembangan sumber daya manusia sekaligus membuka ruang keterlibatan dunia industri dalam kegiatan pendidikan. Sementara itu, kolaborasi dengan institusi pendidikan diharapkan dapat memperkuat hubungan antara pengetahuan akademis, pengalaman praktis, dan kebutuhan profesional.",
+      },
+      {
+        type: "heading",
+        text: "Bersama Mempersiapkan Sumber Daya Manusia yang Kompeten",
+      },
+      {
+        type: "paragraph",
+        text: "Terjalinnya kemitraan dengan Universitas Islam Kadiri merupakan bagian dari komitmen LeanCore Consulting dalam mendukung pengembangan kompetensi dan memperkuat hubungan antara dunia pendidikan dan industri.",
+      },
+      {
+        type: "paragraph",
+        text: "Melalui peluang program magang, sertifikasi profesional, workshop, training, kegiatan akademik, serta riset industri, kerja sama ini diharapkan dapat memberikan ruang pembelajaran yang lebih aplikatif dan relevan dengan kebutuhan dunia profesional.",
+      },
+      {
+        type: "paragraph",
+        text: "LeanCore Consulting menyambut baik kemitraan ini dan berharap kolaborasi bersama Universitas Islam Kadiri dapat terus berkembang melalui berbagai program yang produktif, inovatif, dan berkelanjutan. Dengan menghubungkan keahlian akademis dan pengalaman industri, kedua pihak berupaya memberikan kontribusi nyata bagi pengembangan sumber daya manusia dan peningkatan daya saing industri di Indonesia.",
+      },
+      {
+        type: "quote",
+        text: "Bridging Academic Knowledge and Industry Expertise to Develop Future-Ready Professionals.",
+      },
+    ],
+  },
+  {
     slug: "timotius-febry-christian-world-top-5-percent-scholar-2026",
     image: "/article/article8.jpg",
     category: "ACHIEVEMENTS & RECOGNITION",
