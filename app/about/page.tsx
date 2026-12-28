@@ -6,55 +6,263 @@ import { useEffect, useState, useRef } from "react";
 
 // ================= Partner Community =================
 const communityPartnerLogos = [
-  "/partner/OMS.jpeg",
-  "/partner/NLC.jpeg",
-  "/partner/ASCI.jpeg",
+  {
+    logo: "/partner/OMS.jpeg",
+    link: "https://leancore.consulting/",
+    name: "OMS",
+  },
+  {
+    logo: "/partner/NLC.jpeg",
+    link: "https://nlc.or.id/en/",
+    name: "NLC",
+  },
+  {
+    logo: "/partner/ASCI.jpeg",
+    link: "https://www.instagram.com/asci.jatayu/?hl=en",
+    name: "ASCI",
+  },
 ];
 
 // ================= Partner Industri =================
+// const industryPartnerLogos = [
+//   "/partner/bankArthaya.png",
+//   "/partner/cbos.jpg",
+//   "/partner/sci.png",
+//   "/partner/cocaCola.png",
+//   "/partner/freeport.png",
+//   "/partner/HMSampoerna.png",
+//   "/partner/idFood.png",
+//   "/partner/kai.png",
+//   "/partner/kementrianPertahanan.png",
+//   "/partner/kiabadi.png",
+//   "/partner/kimiaFarma.png",
+//   "/partner/logo_global.png",
+//   "/partner/maesaGroup.jpg",
+//   "/partner/mandiri.png",
+//   "/partner/mapnGroup.png",
+//   "/partner/mpmMotor.jpg",
+//   "/partner/ot.png",
+//   "/partner/perhimpunan.png",
+//   "/partner/petroKimia.png",
+//   "/partner/pln.png",
+//   "/partner/pmpGroup.png",
+//   "/partner/pratamaGroup.png",
+//   "/partner/rodaLink.jpg",
+//   "/partner/sig.jpg",
+//   "/partner/silog.jpg",
+//   "/partner/supra.png",
+//   "/partner/ubmBiscuits.png",
+//   "/partner/visiniaga.png",
+//   "/partner/IcePro_Solusindo.png",
+// ];
+
 const industryPartnerLogos = [
-  "/partner/bankArthaya.png",
-  "/partner/cbos.jpg",
-  "/partner/sci.png",
-  "/partner/cocaCola.png",
-  "/partner/freeport.png",
-  "/partner/HMSampoerna.png",
-  "/partner/idFood.png",
-  "/partner/kai.png",
-  "/partner/kementrianPertahanan.png",
-  "/partner/kiabadi.png",
-  "/partner/kimiaFarma.png",
-  "/partner/logo_global.png",
-  "/partner/maesaGroup.jpg",
-  "/partner/mandiri.png",
-  "/partner/mapnGroup.png",
-  "/partner/mpmMotor.jpg",
-  "/partner/ot.png",
-  "/partner/perhimpunan.png",
-  "/partner/petroKimia.png",
-  "/partner/pln.png",
-  "/partner/pmpGroup.png",
-  "/partner/pratamaGroup.png",
-  "/partner/rodaLink.jpg",
-  "/partner/sig.jpg",
-  "/partner/silog.jpg",
-  "/partner/supra.png",
-  "/partner/ubmBiscuits.png",
-  "/partner/visiniaga.png",
-  "/partner/IcePro_Solusindo.png",
+  {
+    logo: "/partner/bankArthaya.png",
+    name: "Bank Arthaya",
+    link: "https://bankarthaya.com/",
+  },
+  {
+    logo: "/partner/cbos.jpg",
+    name: "CBOS",
+    link: "https://www.instagram.com/cbos_ciputra/",
+  },
+  {
+    logo: "/partner/sci.png",
+    name: "Supply Chain Indonesia (SCI)",
+    link: "https://supplychainindonesia.com/",
+  },
+  {
+    logo: "/partner/cocaCola.png",
+    name: "Coca-Cola",
+    link: "https://www.coca-cola.com/id/id",
+  },
+  {
+    logo: "/partner/freeport.png",
+    name: "Freeport Indonesia",
+    link: "https://ptfi.co.id/",
+  },
+  {
+    logo: "/partner/HMSampoerna.png",
+    name: "HM Sampoerna",
+    link: "https://www.sampoerna.com/",
+  },
+  {
+    logo: "/partner/idFood.png",
+    name: "ID Food",
+    link: "https://idfood.co.id/",
+  },
+  {
+    logo: "/partner/kai.png",
+    name: "Kereta Api Indonesia (KAI)",
+    link: "https://www.kai.id/",
+  },
+  {
+    logo: "/partner/kementrianPertahanan.png",
+    name: "Kementerian Pertahanan RI",
+    link: "https://www.kemhan.go.id/",
+  },
+  {
+    logo: "/partner/kiabadi.png",
+    name: "KIA Abadi",
+    link: "https://kiabadi.com/",
+  },
+  {
+    logo: "/partner/kimiaFarma.png",
+    name: "Kimia Farma",
+    link: "https://www.kimiafarma.co.id/",
+  },
+  {
+    logo: "/partner/logo_global.png",
+    name: "Global Pratama Group",
+    link: "https://globalpratama.co.id/",
+  },
+  {
+    logo: "/partner/maesaGroup.jpg",
+    name: "Maesa Group",
+    link: "https://www.maesagroup.com/en",
+  },
+  {
+    logo: "/partner/mandiri.png",
+    name: "Bank Mandiri",
+    link: "https://www.bankmandiri.co.id/",
+  },
+  {
+    logo: "/partner/mapnGroup.png",
+    name: "MAPN Group",
+    link: "https://mapn.co.id/",
+  },
+  {
+    logo: "/partner/mpmMotor.jpg",
+    name: "MPM Motor",
+    link: "https://www.mpmgroup.co.id/",
+  },
+  {
+    logo: "/partner/ot.png",
+    name: "OT Group",
+    link: "https://www.ot.id/",
+  },
+  {
+    logo: "/partner/perhimpunan.png",
+    name: "Perhimpunan",
+    link: "https://pppkpetra.sch.id/",
+  },
+  {
+    logo: "/partner/petroKimia.png",
+    name: "Petrokimia Gresik",
+    link: "https://petrokimia-gresik.com/",
+  },
+  {
+    logo: "/partner/pln.png",
+    name: "PLN",
+    link: "https://web.pln.co.id/",
+  },
+  {
+    logo: "/partner/pmpGroup.png",
+    name: "PMP Group",
+    link: "https://www.instagram.com/pmpgroup.id/?hl=en",
+  },
+  {
+    logo: "/partner/pratamaGroup.png",
+    name: "Pratama Group",
+    link: "https://globalpratama.co.id/",
+  },
+  {
+    logo: "/partner/rodaLink.jpg",
+    name: "Rodalink",
+    link: "https://www.rodalink.com/",
+  },
+  {
+    logo: "/partner/sig.jpg",
+    name: "Semen Indonesia Group (SIG)",
+    link: "https://sig.id/",
+  },
+  {
+    logo: "/partner/silog.jpg",
+    name: "SILOG",
+    link: "https://www.silog.co.id/",
+  },
+  {
+    logo: "/partner/supra.png",
+    name: "Supra",
+    link: "https://suprabakti.co.id/",
+  },
+  {
+    logo: "/partner/ubmBiscuits.png",
+    name: "UBM Biscuits",
+    link: "https://www.instagram.com/ubmbiscuits/?hl=en",
+  },
+  {
+    logo: "/partner/visiniaga.png",
+    name: "Visiniaga Mitra Kreasindo",
+    link: "https://www.visiniaga.com/",
+  },
+  {
+    logo: "/partner/IcePro_Solusindo.png",
+    name: "IcePro Solusindo",
+    link: "https://ice.mediatamatech.id/",
+  },
 ];
 
 // ================= Partner Universitas =================
+// const universityPartnerLogos = [
+//   "/partner/uc.jpg",
+//   "/partner/univPertahanan.jpg",
+//   "/partner/uvers.png",
+//   "/partner/tutWuri.jpg",
+//   "/partner/utm.png",
+//   "/partner/matana.png",
+//   "/partner/unhas.jpg",
+//   "/partner/UNISKA.png",
+//   "/partner/UNESA.png",
+// ];
+
 const universityPartnerLogos = [
-  "/partner/uc.jpg",
-  "/partner/univPertahanan.jpg",
-  "/partner/uvers.png",
-  "/partner/tutWuri.jpg",
-  "/partner/utm.png",
-  "/partner/matana.png",
-  "/partner/unhas.jpg",
-  "/partner/UNISKA.png",
-  "/partner/UNESA.png",
+  {
+    logo: "/partner/uc.jpg",
+    name: "Universitas Ciputra",
+    link: "https://www.ciputra.ac.id/",
+  },
+  {
+    logo: "/partner/univPertahanan.jpg",
+    name: "Universitas Pertahanan RI",
+    link: "https://www.idu.ac.id/",
+  },
+  {
+    logo: "/partner/uvers.png",
+    name: "Universitas Universal",
+    link: "https://www.uvers.ac.id/",
+  },
+  {
+    logo: "/partner/tutWuri.jpg",
+    name: "Tut Wuri Handayani",
+    link: "https://www.kemdikbud.go.id/",
+  },
+  {
+    logo: "/partner/utm.png",
+    name: "Universitas Trunojoyo Madura",
+    link: "https://www.trunojoyo.ac.id/",
+  },
+  {
+    logo: "/partner/matana.png",
+    name: "Matana University",
+    link: "https://matanauniversity.ac.id/",
+  },
+  {
+    logo: "/partner/unhas.jpg",
+    name: "Universitas Hasanuddin",
+    link: "https://unhas.ac.id/",
+  },
+  {
+    logo: "/partner/UNISKA.png",
+    name: "Universitas Islam Kadiri (UNISKA)",
+    link: "https://uniska-kediri.ac.id/",
+  },
+  {
+    logo: "/partner/UNESA.png",
+    name: "Universitas Negeri Surabaya (UNESA)",
+    link: "https://www.unesa.ac.id/",
+  },
 ];
 
 const allMembers = [
@@ -2056,59 +2264,29 @@ export default function AboutCompany() {
               data-anim="fade"
               data-delay="3"
             />
-            {/* <div
-              className="marquee-wrap"
-              data-animate
-              data-anim="fade"
-              data-delay="0"
-            >
-              <div className="marquee-track">
-                `{" "}
-                {[...communityPartnerLogos, ...communityPartnerLogos].map(
-                  (logo, i) => (
-                    <div
-                      key={`community-${i}`}
-                      style={{
-                        flexShrink: 0,
-                        display: "flex",
-                        alignItems: "center",
-                        justifyContent: "center",
-                        padding: "0 16px",
-                      }}
-                    >
-                      <Image
-                        src={logo}
-                        alt="Community Partner Logo"
-                        width={160}
-                        height={80}
-                        className="object-contain"
-                        style={{ maxHeight: 72, width: "auto" }}
-                      />
-                    </div>
-                  ),
-                )}
-              </div>
-            </div> */}
             <div
-              className="flex flex-wrap  gap-12  pb-20"
+              className="flex flex-wrap gap-12 pb-20"
               data-animate
               data-anim="fade"
               data-delay="0"
             >
-              {communityPartnerLogos.map((logo, i) => (
-                <div
+              {communityPartnerLogos.map((partner, i) => (
+                <a
                   key={`community-${i}`}
+                  href={partner.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="flex items-center justify-center"
                 >
                   <Image
-                    src={logo}
-                    alt="Community Partner Logo"
+                    src={partner.logo}
+                    alt={partner.name}
                     width={160}
                     height={80}
                     className="object-contain"
                     style={{ maxHeight: 72, width: "auto" }}
                   />
-                </div>
+                </a>
               ))}
             </div>
             `{/* Industry Partners */}
@@ -2142,9 +2320,12 @@ export default function AboutCompany() {
                 style={{ animationDuration: "132s" }}
               >
                 {[...industryPartnerLogos, ...industryPartnerLogos].map(
-                  (logo, i) => (
-                    <div
+                  (partner, i) => (
+                    <a
                       key={`industry-${i}`}
+                      href={partner.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       style={{
                         flexShrink: 0,
                         display: "flex",
@@ -2154,14 +2335,14 @@ export default function AboutCompany() {
                       }}
                     >
                       <Image
-                        src={logo}
-                        alt="Industry Partner Logo"
+                        src={partner.logo}
+                        alt={partner.name}
                         width={160}
                         height={80}
                         className="object-contain"
                         style={{ maxHeight: 72, width: "auto" }}
                       />
-                    </div>
+                    </a>
                   ),
                 )}
               </div>
@@ -2193,9 +2374,12 @@ export default function AboutCompany() {
             >
               <div className="marquee-track">
                 {[...universityPartnerLogos, ...universityPartnerLogos].map(
-                  (logo, i) => (
-                    <div
+                  (partner, i) => (
+                    <a
                       key={`university-${i}`}
+                      href={partner.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       style={{
                         flexShrink: 0,
                         display: "flex",
@@ -2205,14 +2389,14 @@ export default function AboutCompany() {
                       }}
                     >
                       <Image
-                        src={logo}
-                        alt="University Partner Logo"
+                        src={partner.logo}
+                        alt={partner.name}
                         width={160}
                         height={80}
                         className="object-contain"
                         style={{ maxHeight: 72, width: "auto" }}
                       />
-                    </div>
+                    </a>
                   ),
                 )}
               </div>
