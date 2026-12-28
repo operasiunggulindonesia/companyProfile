@@ -76,6 +76,43 @@ const testimonials = [
   },
 ];
 
+type HeroSlide = {
+  image: string;
+  subtitle?: string;
+  title?: string;
+  description?: string;
+  button1?: string;
+  link1?: string;
+  button2?: string;
+  link2?: string;
+
+  showOverlay?: boolean;
+  showGrid?: boolean;
+};
+
+const heroSlides: HeroSlide[] = [
+  {
+    image: "/home/hero/home.png",
+    subtitle: "OPERATIONAL EXCELLENCE IS",
+    title: "LEANCORE.",
+    description:
+      "Driving efficiency, precision, and transformation across modern industries.",
+    button1: "EXPLORE SERVICES",
+    link1: "/services",
+    button2: "CONTACT US",
+    link2: "/contact",
+
+    showOverlay: true,
+    showGrid: true,
+  },
+  {
+    image: "/home/hero/home-2.png",
+
+    showOverlay: false,
+    showGrid: true,
+  },
+];
+
 const events = [
   // {
   //   date: "05",
@@ -189,7 +226,51 @@ const services = [
 ];
 
 export default function About() {
+  // State untuk testimonial
   const [tIndex, setTIndex] = useState(0);
+
+  // State untuk Hero Carousel
+  const [heroIndex, setHeroIndex] = useState(1);
+  const [isHeroResetting, setIsHeroResetting] = useState(false);
+
+  const activeHeroIndex =
+    (heroIndex - 1 + heroSlides.length) % heroSlides.length;
+
+  const nextHero = () => {
+    if (isHeroResetting) return;
+    setHeroIndex((prev) => prev + 1);
+  };
+
+  const prevHero = () => {
+    if (isHeroResetting) return;
+    setHeroIndex((prev) => prev - 1);
+  };
+
+  const handleHeroTransitionEnd = (
+    event: React.TransitionEvent<HTMLDivElement>,
+  ) => {
+    if (event.propertyName !== "transform") return;
+
+    if (heroIndex === heroSlides.length + 1) {
+      setIsHeroResetting(true);
+      setHeroIndex(1);
+    } else if (heroIndex === 0) {
+      setIsHeroResetting(true);
+      setHeroIndex(heroSlides.length);
+    }
+  };
+
+  useEffect(() => {
+    if (!isHeroResetting) return;
+
+    const frame = requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        setIsHeroResetting(false);
+      });
+    });
+
+    return () => cancelAnimationFrame(frame);
+  }, [isHeroResetting]);
 
   useEffect(() => {
     const iv = setInterval(
@@ -198,6 +279,16 @@ export default function About() {
     );
     return () => clearInterval(iv);
   }, []);
+
+  useEffect(() => {
+    const iv = setInterval(() => {
+      if (!isHeroResetting) {
+        setHeroIndex((prev) => prev + 1);
+      }
+    }, 7000);
+
+    return () => clearInterval(iv);
+  }, [isHeroResetting]);
 
   useEffect(() => {
     const els = document.querySelectorAll("[data-animate]");
@@ -235,6 +326,7 @@ export default function About() {
           from { opacity: 0; transform: translateY(28px); }
           to   { opacity: 1; transform: translateY(0); }
         }
+        
 
         @keyframes scrollPulse {
           0%, 100% { opacity: 0.4; transform: scaleY(0.8); }
@@ -306,14 +398,46 @@ export default function About() {
         .hero-bg {
           position: absolute;
           inset: 0;
-          background-image: url('/home.jpg');
+          overflow: hidden;
+        }
+
+        .hero-bg-track {
+          display: flex;
+          width: 100%;
+          height: 100%;
+          transition: transform 1.1s cubic-bezier(0.65, 0, 0.35, 1);
+          will-change: transform;
+        }
+
+        .hero-bg-slide {
+          flex: 0 0 100%;
+          width: 100%;
+          height: 100%;
           background-size: cover;
           background-position: center;
+          background-repeat: no-repeat;
+        }
+
+        @keyframes heroImageSlide {
+          from {
+            opacity: 0.7;
+            transform: translateX(40px);
+          }
+          to {
+            opacity: 1;
+            transform: translateX(0);
+          }
         }
         .hero-overlay {
           position: absolute;
           inset: 0;
-          background: linear-gradient(to bottom, rgba(0,42,78,0.88) 0%, rgba(0,66,118,0.78) 50%, rgba(0,20,40,0.88) 100%);
+          background: linear-gradient(
+            to bottom,
+            rgba(0, 42, 78, 0.55) 0%,
+            rgba(0, 66, 118, 0.45) 30%,
+            rgba(0, 20, 40, 0.60) 80%
+          );
+          transition: opacity 0.8s ease;
         }
         .hero-grid-tex {
           position: absolute;
@@ -440,6 +564,70 @@ export default function About() {
           bottom: 0; left: 0; right: 0;
           height: 80px;
           background: linear-gradient(to bottom, transparent, #F8FAFC);
+        }
+
+        .hero-arrow {
+          position: absolute;
+          z-index: 5;
+          top: 50%;
+          transform: translateY(-50%);
+          width: 44px;
+          height: 44px;
+          border: 1px solid rgba(255,255,255,0.4);
+          border-radius: 50%;
+          background: rgba(0,42,78,0.35);
+          color: #fff;
+          font-size: 26px;
+          cursor: pointer;
+          transition: all 0.3s ease;
+        }
+
+        .hero-arrow:hover {
+          background: #FACC15;
+          color: #004276;
+        }
+
+        .hero-arrow-left {
+          left: 32px;
+        }
+
+        .hero-arrow-right {
+          right: 32px;
+        }
+
+        .hero-indicators {
+          position: absolute;
+          z-index: 5;
+          bottom: 35px;
+          left: 50%;
+          transform: translateX(-50%);
+          display: flex;
+          gap: 9px;
+        }
+
+        .hero-dot {
+          width: 8px;
+          height: 8px;
+          border: none;
+          border-radius: 20px;
+          background: rgba(255,255,255,0.45);
+          cursor: pointer;
+          transition: all 0.3s ease;
+        }
+
+        .hero-dot.active {
+          width: 26px;
+          background: #FACC15;
+        }
+
+        @media (max-width: 640px) {
+          .hero-arrow-left {
+            left: 12px;
+          }
+
+          .hero-arrow-right {
+            right: 12px;
+          }
         }
 
         /* ── SHARED SECTION STYLES ── */
@@ -1298,32 +1486,134 @@ export default function About() {
       <div className="home-page">
         {/* ── HERO ── */}
         <section className="hero-section">
-          <div className="hero-bg" />
-          <div className="hero-overlay" />
-          <div className="hero-grid-tex" />
-          <div className="hero-content">
-            <h1 className="hero-title hero-anim-2">
-              <span className="hero-title-sub">OPERATIONAL EXCELLENCE IS</span>
-              <span className="hero-title-main">LEANCORE.</span>
-            </h1>
-            <p className="hero-tagline hero-anim-3">
-              Driving efficiency, precision, and transformation across modern
-              industries.
-            </p>
-
-            <div className="hero-btns hero-anim-5">
-              <Link href="/services" className="hero-btn-primary">
-                EXPLORE SERVICES →
-              </Link>
-              <Link href="/contact" className="hero-btn-secondary">
-                CONTACT US
-              </Link>
-            </div>
-            <div className="hero-scroll hero-anim-5">
-              <span className="hero-scroll-label">SCROLL TO EXPLORE</span>
-              <div className="hero-scroll-line" />
+          {/* Background Carousel Track */}
+          <div className="hero-bg">
+            <div
+              className="hero-bg-track"
+              onTransitionEnd={handleHeroTransitionEnd}
+              style={{
+                transform: `translateX(-${heroIndex * 100}%)`,
+                transition: isHeroResetting
+                  ? "none"
+                  : "transform 1.2s cubic-bezier(0.65, 0, 0.35, 1)",
+              }}
+            >
+              {[
+                heroSlides[heroSlides.length - 1],
+                ...heroSlides,
+                heroSlides[0],
+              ].map((slide, index) => (
+                <div
+                  key={index}
+                  className="hero-bg-slide"
+                  style={{
+                    backgroundImage: `url('${slide.image}')`,
+                  }}
+                />
+              ))}
             </div>
           </div>
+
+          {heroSlides[activeHeroIndex].showOverlay && (
+            <div className="hero-overlay" />
+          )}
+
+          {heroSlides[activeHeroIndex].showGrid && (
+            <div className="hero-grid-tex" />
+          )}
+
+          {/* Hero Content */}
+          {(heroSlides[activeHeroIndex].subtitle ||
+            heroSlides[activeHeroIndex].title ||
+            heroSlides[activeHeroIndex].description ||
+            heroSlides[activeHeroIndex].button1 ||
+            heroSlides[activeHeroIndex].button2) && (
+            <div className="hero-content" key={activeHeroIndex}>
+              {(heroSlides[activeHeroIndex].subtitle ||
+                heroSlides[activeHeroIndex].title) && (
+                <h1 className="hero-title hero-anim-2">
+                  {heroSlides[activeHeroIndex].subtitle && (
+                    <span className="hero-title-sub">
+                      {heroSlides[activeHeroIndex].subtitle}
+                    </span>
+                  )}
+
+                  {heroSlides[activeHeroIndex].title && (
+                    <span className="hero-title-main">
+                      {heroSlides[activeHeroIndex].title}
+                    </span>
+                  )}
+                </h1>
+              )}
+
+              {heroSlides[activeHeroIndex].description && (
+                <p className="hero-tagline hero-anim-3">
+                  {heroSlides[activeHeroIndex].description}
+                </p>
+              )}
+
+              {(heroSlides[activeHeroIndex].button1 ||
+                heroSlides[activeHeroIndex].button2) && (
+                <div className="hero-btns hero-anim-5">
+                  {heroSlides[activeHeroIndex].button1 &&
+                    heroSlides[activeHeroIndex].link1 && (
+                      <Link
+                        href={heroSlides[activeHeroIndex].link1}
+                        className="hero-btn-primary"
+                      >
+                        {heroSlides[activeHeroIndex].button1} →
+                      </Link>
+                    )}
+
+                  {heroSlides[activeHeroIndex].button2 &&
+                    heroSlides[activeHeroIndex].link2 && (
+                      <Link
+                        href={heroSlides[activeHeroIndex].link2}
+                        className="hero-btn-secondary"
+                      >
+                        {heroSlides[activeHeroIndex].button2}
+                      </Link>
+                    )}
+                </div>
+              )}
+
+              <div className="hero-scroll hero-anim-5">
+                <span className="hero-scroll-label">SCROLL TO EXPLORE</span>
+                <div className="hero-scroll-line" />
+              </div>
+            </div>
+          )}
+
+          {/* Previous */}
+          <button
+            className="hero-arrow hero-arrow-left"
+            onClick={prevHero}
+            aria-label="Previous slide"
+          >
+            &#8249;
+          </button>
+
+          {/* Next */}
+          <button
+            className="hero-arrow hero-arrow-right"
+            onClick={nextHero}
+            aria-label="Next slide"
+          >
+            &#8250;
+          </button>
+
+          {/* Indicators */}
+          <div className="hero-indicators">
+            {heroSlides.map((slide, index) => (
+              <button
+                key={index}
+                className={`hero-dot ${heroIndex === index ? "active" : ""}`}
+                onClick={() => setHeroIndex(index)}
+                aria-label={`Go to slide ${index + 1}`}
+              />
+            ))}
+          </div>
+
           <div className="hero-bottom-fade" />
         </section>
 
