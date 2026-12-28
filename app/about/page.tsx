@@ -322,6 +322,19 @@ const allMembers = [
 
 const trainers = [
   {
+    name: "Arif Wibisono, PhD, C-KPI",
+    position: "Avolut Global Indonesia - Senior Business Analyst",
+    linkedin: "https://www.linkedin.com/in/arifwibisono/",
+    expertise: ["Strategic Business Analyst"],
+  },
+  {
+    name: "Alexander Hiro Wibisono, S.Si., M.M., COSD",
+    position: "Director of PT Sukses Ilmu Indonesia",
+    linkedin:
+      "https://www.linkedin.com/in/alexander-hiro-wibisono-s-si-m-m-cosd-%E3%82%A6%E3%82%A3%E3%83%93%E3%82%BD%E3%83%8E%E3%80%81%E5%BA%83%E3%80%80%E3%82%A2%E3%83%AC%E3%82%AF%E3%82%B5%E3%83%B3%E3%83%80-04b582217/",
+    expertise: ["Strategic Business Analyst"],
+  },
+  {
     name: "Dr. Widya Arif Sofyan Kurniawan, S.M., M.M. CSBA",
     position: "VPC H.M. Sampoerna TPO",
     linkedin: "https://www.linkedin.com/",
@@ -341,7 +354,7 @@ const trainers = [
   },
   {
     name: "Agus Darsono, MM., CSBA",
-    position: "Director PT. United Waru Biscuit Manufactory",
+    position: "Director of PT. United Waru Biscuit Manufactory",
     linkedin: "https://www.linkedin.com/in/agus-darsono-a300b438/",
     expertise: ["Retail Management"],
   },
