@@ -15,6 +15,7 @@ const communityPartnerLogos = [
 const industryPartnerLogos = [
   "/partner/bankArthaya.png",
   "/partner/cbos.jpg",
+  "/partner/sci.png",
   "/partner/cocaCola.png",
   "/partner/freeport.png",
   "/partner/HMSampoerna.png",
