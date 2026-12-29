@@ -399,6 +399,11 @@ export default function About() {
           position: absolute;
           inset: 0;
           overflow: hidden;
+          background-image: url('/home/hero/home.png');
+          background-size: cover;
+          background-position: center;
+          background-repeat: no-repeat;
+          background-color: #004276;
         }
 
         .hero-bg-track {
