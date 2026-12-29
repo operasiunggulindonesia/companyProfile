@@ -1607,8 +1607,11 @@ export default function About() {
             {heroSlides.map((slide, index) => (
               <button
                 key={index}
-                className={`hero-dot ${heroIndex === index ? "active" : ""}`}
-                onClick={() => setHeroIndex(index)}
+                className={`hero-dot ${activeHeroIndex === index ? "active" : ""}`}
+                onClick={() => {
+                  if (isHeroResetting) return;
+                  setHeroIndex(index + 1);
+                }}
                 aria-label={`Go to slide ${index + 1}`}
               />
             ))}
