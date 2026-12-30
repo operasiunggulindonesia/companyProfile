@@ -572,7 +572,6 @@ export const articlesContent: ArticleContent[] = [
       },
     ],
   },
-
   {
     slug: "leancore-consulting-universitas-universal-batam-mou-2026",
     image: "/article/article7.jpg",
@@ -678,7 +677,6 @@ export const articlesContent: ArticleContent[] = [
       },
     ],
   },
-
   {
     slug: "prof-timotius-febry-christian-nominasi-logisym-awards-2026",
     image: "/article/article4.png",

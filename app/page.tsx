@@ -225,6 +225,23 @@ const services = [
   // { title: "Data Solution", image: "/data-solution.jpg", slug: "dataSolution" },
 ];
 
+// ── FEATURED BOOK POPUP CONFIGURATION ──
+const featuredBookPopup = {
+  enabled: true,
+  title: "NEW PUBLICATION",
+  subtitle: "Expand Your Knowledge",
+  book: {
+    slug: "/digital-business-law",
+    image: "/publication/book/LawDig.png",
+    title:
+      "Digital Business Law: Strategi Hukum, Risiko, dan Tata Kelola untuk Bisnis Digital",
+    // subtitle: "Management and Solutions",
+    // description:
+    //   "Discover the concepts, strategies, and solutions behind effective urban logistics management.",
+  },
+  buttonText: "EXPLORE THE BOOK",
+};
+
 export default function About() {
   // State untuk testimonial
   const [tIndex, setTIndex] = useState(0);
@@ -232,6 +249,9 @@ export default function About() {
   // State untuk Hero Carousel
   const [heroIndex, setHeroIndex] = useState(1);
   const [isHeroResetting, setIsHeroResetting] = useState(false);
+
+  // State untuk Pop up
+  const [showBookPopup, setShowBookPopup] = useState(featuredBookPopup.enabled);
 
   const activeHeroIndex =
     (heroIndex - 1 + heroSlides.length) % heroSlides.length;
@@ -1450,22 +1470,279 @@ export default function About() {
           }
         }
 
+        /* ── FEATURED BOOK POPUP ── */
+@keyframes bookPopupFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
 
-        /* ── WA FLOAT ── */
-        .wa-float {
-          position: fixed;
-          right: 24px; bottom: 24px; z-index: 50;
-          display: inline-flex; align-items: center; gap: 10px;
-          background: #25D366; color: #fff;
-          padding: 12px 20px; border-radius: 2px;
-          box-shadow: 0 8px 32px rgba(37,211,102,0.35);
-          text-decoration: none;
-          font-size: 12px; font-weight: 700; letter-spacing: 0.08em;
-          transition: background 0.2s, transform 0.2s;
-        }
-        .wa-float:hover { background: #1EBE5D; transform: translateY(-2px); }
-        .wa-float-label { display: none; }
-        @media (min-width: 768px) { .wa-float-label { display: inline; } }
+@keyframes bookPopupEnter {
+  from { opacity: 0; transform: translateY(18px) scale(0.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.book-popup-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(3px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  animation: bookPopupFade 0.3s ease;
+}
+
+.book-popup {
+  position: relative;
+  width: 100%;
+  max-width: 650px;
+  max-height: 85vh;
+  background: #fff;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  overflow: hidden;
+  border-radius: 6px;
+  box-shadow: 0 20px 60px rgba(0,0,0,.3);
+  animation: bookPopupEnter 0.4s ease;
+}
+
+.book-popup-close {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  z-index: 2;
+  border: none;
+  background: transparent;
+  color: #334155;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+.book-popup-image {
+  min-height: 340px;
+  padding: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, #002D52, #005A91);
+}
+
+.book-popup-image img {
+  max-width: 100%;
+  max-height: 290px;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 12px 18px rgba(0,0,0,.3));
+}
+
+.book-popup-content {
+  padding: 38px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.book-popup-eyebrow {
+  color: #B58B27;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .18em;
+  margin-bottom: 12px;
+}
+
+.book-popup-subtitle {
+  color: #64748B;
+  font-size: 12px;
+}
+
+.book-popup-title {
+  color: #004276;
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1.15;
+  margin: 0 0 8px;
+}
+
+.book-popup-book-subtitle {
+  color: #B58B27;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.book-popup-description {
+  color: #64748B;
+  font-size: 13px;
+  line-height: 1.75;
+  margin-bottom: 24px;
+}
+
+.book-popup-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  width: fit-content;
+  background: #FACC15;
+  color: #004276;
+  padding: 12px 18px;
+  text-decoration: none;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .08em;
+}
+
+.book-popup-bottom {
+  color: #94A3B8;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  margin-top: 24px;
+}
+
+@media (max-width: 600px) {
+  .book-popup {
+    max-width: 380px;
+    max-height: 85vh;
+    grid-template-columns: 1fr;
+    overflow-y: auto;
+  }
+
+  .book-popup-image {
+    min-height: 190px;
+    padding: 20px;
+  }
+
+  .book-popup-image img {
+    max-height: 160px;
+    max-width: 120px;
+  }
+
+  .book-popup-content {
+    padding: 25px;
+  }
+}
+
+
+/* ── FLOATING CONTACT BUTTONS ── */
+.floating-actions {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.wa-float,
+.community-float {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 20px;
+  border-radius: 30px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.wa-float {
+  background: #25D366;
+}
+
+.community-float {
+  background: #004276;
+  border: 1px solid rgba(214, 174, 66, 0.65);
+}
+
+.wa-float:hover,
+.community-float:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+.wa-float-label,
+.community-float-label {
+  display: none;
+}
+
+/* ── COMMUNITY FLOAT PREMIUM GLOW ── */
+.community-float {
+  position: relative;
+  background: #004276;
+  border: 1px solid rgba(214, 174, 66, 0.9);
+  animation: communityFloatPulse 2.5s ease-in-out infinite;
+  box-shadow:
+    0 4px 16px rgba(0,66,118,0.2),
+    0 0 12px rgba(214,174,66,0.3);
+}
+
+.community-float span:first-child {
+  filter: grayscale(1) brightness(0) invert(1);
+}
+
+.community-float::before {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border: 1.5px solid rgba(214,174,66,0.8);
+  border-radius: 35px;
+  box-shadow: 0 0 14px rgba(214,174,66,0.25);
+  animation: communitySoftGlow 2.5s ease-out infinite;
+  pointer-events: none;
+}
+
+@keyframes communityFloatPulse {
+  0%, 100% {
+    box-shadow:
+      0 4px 16px rgba(0,66,118,0.2),
+      0 0 8px rgba(214,174,66,0.2);
+  }
+  50% {
+    box-shadow:
+      0 5px 22px rgba(0,66,118,0.25),
+      0 0 20px rgba(214,174,66,0.5);
+  }
+}
+
+@keyframes communitySoftGlow {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.045);
+  }
+}
+
+@media (min-width: 768px) {
+  .wa-float-label,
+  .community-float-label {
+    display: inline;
+  }
+}
+
+@media (max-width: 767px) {
+  .floating-actions {
+    right: 15px;
+    bottom: 18px;
+    gap: 10px;
+  }
+
+  .wa-float,
+  .community-float {
+    padding: 12px;
+  }
+}
 
         /* ── RESPONSIVE ── */
         @media (max-width: 1024px) {
@@ -1489,6 +1766,59 @@ export default function About() {
       `}</style>
 
       <div className="home-page">
+        {/* ── FEATURED BOOK POPUP ── */}
+        {showBookPopup && featuredBookPopup.enabled && (
+          <div
+            className="book-popup-overlay"
+            onClick={() => setShowBookPopup(false)}
+          >
+            <div className="book-popup" onClick={(e) => e.stopPropagation()}>
+              <button
+                className="book-popup-close"
+                onClick={() => setShowBookPopup(false)}
+                aria-label="Close popup"
+              >
+                ×
+              </button>
+
+              <div className="book-popup-image">
+                <img
+                  src={featuredBookPopup.book.image}
+                  alt={featuredBookPopup.book.title}
+                />
+              </div>
+              <div className="book-popup-content">
+                <span className="book-popup-eyebrow">
+                  {featuredBookPopup.title}
+                </span>
+                <p className="book-popup-subtitle">
+                  {featuredBookPopup.subtitle}
+                </p>
+                <h2 className="book-popup-title">
+                  {featuredBookPopup.book.title}
+                </h2>
+                <p className="book-popup-book-subtitle">
+                  {featuredBookPopup.book.subtitle}
+                </p>
+                <p className="book-popup-description">
+                  {featuredBookPopup.book.description}
+                </p>
+                <Link
+                  href={`/publications/${featuredBookPopup.book.slug}`}
+                  className="book-popup-button"
+                  onClick={() => setShowBookPopup(false)}
+                >
+                  {featuredBookPopup.buttonText}
+                  <span>→</span>
+                </Link>
+                <span className="book-popup-bottom">
+                  LEARN MORE. GROW FURTHER.
+                </span>
+              </div>
+            </div>
+          </div>
+        )}
+
         {/* ── HERO ── */}
         <section className="hero-section">
           {/* Background Carousel Track */}
@@ -1975,7 +2305,7 @@ export default function About() {
                     Check & Download the 2026 Schedule
                   </h3>
                   <p className="programs-right-desc">
-                    Don't miss your opportunity to join our upcoming programs.
+                    Dont miss your opportunity to join our upcoming programs.
                     Review the complete 2026 schedule and download the full
                     calendar today.
                   </p>
@@ -2052,22 +2382,36 @@ export default function About() {
           </div>
         </section>
 
-        {/* ── WA FLOAT ── */}
-        <a
-          href="https://wa.me/6281803540000?text=Halo%20LeanCore%20Consulting,%20saya%20ingin%20informasi%20lebih%20lanjut."
-          target="_blank"
-          rel="noopener noreferrer"
-          className="wa-float"
-        >
-          <img
-            src="/wa.svg"
-            alt="WhatsApp"
-            width={18}
-            height={18}
-            style={{ filter: "brightness(0) invert(1)" }}
-          />
-          <span className="wa-float-label">CHAT VIA WHATSAPP</span>
-        </a>
+        {/* ── FLOATING CONTACT BUTTONS ── */}
+        <div className="floating-actions">
+          {/* WHATSAPP CHAT */}
+          <a
+            href="https://wa.me/6281803540000?text=Halo%20LeanCore%20Consulting,%20saya%20ingin%20informasi%20lebih%20lanjut."
+            target="_blank"
+            rel="noopener noreferrer"
+            className="wa-float"
+          >
+            <img
+              src="/wa.svg"
+              alt="WhatsApp"
+              width={18}
+              height={18}
+              style={{ filter: "brightness(0) invert(1)" }}
+            />
+            <span className="wa-float-label">CHAT VIA WHATSAPP</span>
+          </a>
+
+          {/* JOIN COMMUNITY */}
+          <a
+            href="https://chat.whatsapp.com/JFCQDPXTYnz6X6t1WImwQG?mode=gi_t"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="community-float"
+          >
+            <span>👥</span>
+            <span className="community-float-label">JOIN OUR COMMUNITY</span>
+          </a>
+        </div>
       </div>
     </>
   );
