@@ -235,9 +235,8 @@ const featuredBookPopup = {
     image: "/publication/book/LawDig.png",
     title:
       "Digital Business Law: Strategi Hukum, Risiko, dan Tata Kelola untuk Bisnis Digital",
-    // subtitle: "Management and Solutions",
-    // description:
-    //   "Discover the concepts, strategies, and solutions behind effective urban logistics management.",
+    subtitle: "",
+    description: "",
   },
   buttonText: "EXPLORE THE BOOK",
 };
