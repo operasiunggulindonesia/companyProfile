@@ -226,19 +226,33 @@ const services = [
 ];
 
 // ── FEATURED BOOK POPUP CONFIGURATION ──
+// Tampilan 1
+// const featuredBookPopup = {
+//   enabled: true,
+//   title: "NEW PUBLICATION",
+//   subtitle: "Expand Your Knowledge",
+//   book: {
+//     slug: "/digital-business-law",
+//     image: "/publication/book/LawDig.png",
+//     title:
+//       "Digital Business Law: Strategi Hukum, Risiko, dan Tata Kelola untuk Bisnis Digital",
+//     subtitle: "",
+//     description: "",
+//   },
+//   buttonText: "EXPLORE THE BOOK",
+// };
+
+// Tampilan 2
+// ── LCC BOOK COLLECTION POPUP ──
 const featuredBookPopup = {
   enabled: true,
-  title: "NEW PUBLICATION",
-  subtitle: "Expand Your Knowledge",
-  book: {
-    slug: "/digital-business-law",
-    image: "/publication/book/LawDig.png",
-    title:
-      "Digital Business Law: Strategi Hukum, Risiko, dan Tata Kelola untuk Bisnis Digital",
-    subtitle: "",
-    description: "",
-  },
-  buttonText: "EXPLORE THE BOOK",
+  title: "LCC BOOK COLLECTION",
+  subtitle: "Structured Thinking & Applied References",
+  description:
+    "Alongside our consulting work, LCC maintains a collection of references that reflect how we approach business, management, and evidence-based decision-making. Drawn from research and advisory practice, these titles offer structured perspectives on the challenges organizations face today. Browse the collection at your own pace and revisit the ideas most relevant to your work.",
+  image: "/home/popup/lcc-book-collection.png",
+  buttonText: "EXPLORE COLLECTION",
+  link: "/publications",
 };
 
 export default function About() {
@@ -1469,160 +1483,246 @@ export default function About() {
           }
         }
 
+        // TAMPILAN POP UP 1
         /* ── FEATURED BOOK POPUP ── */
-@keyframes bookPopupFade {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
+        // @keyframes bookPopupFade {
+        //   from { opacity: 0; }
+        //   to { opacity: 1; }
+        // }
 
-@keyframes bookPopupEnter {
-  from { opacity: 0; transform: translateY(18px) scale(0.97); }
-  to { opacity: 1; transform: translateY(0) scale(1); }
-}
+        // @keyframes bookPopupEnter {
+        //   from { opacity: 0; transform: translateY(18px) scale(0.97); }
+        //   to { opacity: 1; transform: translateY(0) scale(1); }
+        // }
 
-.book-popup-overlay {
-  position: fixed;
-  inset: 0;
-  z-index: 9999;
-  background: rgba(0, 0, 0, 0.65);
-  backdrop-filter: blur(3px);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-  animation: bookPopupFade 0.3s ease;
-}
+        // .book-popup-overlay {
+        //   position: fixed;
+        //   inset: 0;
+        //   z-index: 9999;
+        //   background: rgba(0, 0, 0, 0.65);
+        //   backdrop-filter: blur(3px);
+        //   display: flex;
+        //   align-items: center;
+        //   justify-content: center;
+        //   padding: 20px;
+        //   animation: bookPopupFade 0.3s ease;
+        // }
 
-.book-popup {
+        // .book-popup {
+        //   position: relative;
+        //   width: 100%;
+        //   max-width: 650px;
+        //   max-height: 85vh;
+        //   background: #fff;
+        //   display: grid;
+        //   grid-template-columns: 0.85fr 1.15fr;
+        //   overflow: hidden;
+        //   border-radius: 6px;
+        //   box-shadow: 0 20px 60px rgba(0,0,0,.3);
+        //   animation: bookPopupEnter 0.4s ease;
+        // }
+
+        // .book-popup-close {
+        //   position: absolute;
+        //   top: 12px;
+        //   right: 14px;
+        //   z-index: 2;
+        //   border: none;
+        //   background: transparent;
+        //   color: #334155;
+        //   font-size: 26px;
+        //   cursor: pointer;
+        // }
+
+        // .book-popup-image {
+        //   min-height: 340px;
+        //   padding: 28px;
+        //   display: flex;
+        //   align-items: center;
+        //   justify-content: center;
+        //   background: linear-gradient(145deg, #002D52, #005A91);
+        // }
+
+        // .book-popup-image img {
+        //   max-width: 100%;
+        //   max-height: 290px;
+        //   width: auto;
+        //   object-fit: contain;
+        //   filter: drop-shadow(0 12px 18px rgba(0,0,0,.3));
+        // }
+
+        // .book-popup-content {
+        //   padding: 38px 30px;
+        //   display: flex;
+        //   flex-direction: column;
+        //   justify-content: center;
+        // }
+
+        // .book-popup-eyebrow {
+        //   color: #B58B27;
+        //   font-size: 10px;
+        //   font-weight: 800;
+        //   letter-spacing: .18em;
+        //   margin-bottom: 12px;
+        // }
+
+        // .book-popup-subtitle {
+        //   color: #64748B;
+        //   font-size: 12px;
+        // }
+
+        // .book-popup-title {
+        //   color: #004276;
+        //   font-size: 30px;
+        //   font-weight: 800;
+        //   line-height: 1.15;
+        //   margin: 0 0 8px;
+        // }
+
+        // .book-popup-book-subtitle {
+        //   color: #B58B27;
+        //   font-size: 13px;
+        //   font-weight: 600;
+        // }
+
+        // .book-popup-description {
+        //   color: #64748B;
+        //   font-size: 13px;
+        //   line-height: 1.75;
+        //   margin-bottom: 24px;
+        // }
+
+        // .book-popup-button {
+        //   display: inline-flex;
+        //   align-items: center;
+        //   justify-content: space-between;
+        //   gap: 18px;
+        //   width: fit-content;
+        //   background: #FACC15;
+        //   color: #004276;
+        //   padding: 12px 18px;
+        //   text-decoration: none;
+        //   font-size: 10px;
+        //   font-weight: 800;
+        //   letter-spacing: .08em;
+        // }
+
+        // .book-popup-bottom {
+        //   color: #94A3B8;
+        //   font-size: 8px;
+        //   font-weight: 700;
+        //   letter-spacing: .16em;
+        //   margin-top: 24px;
+        // }
+
+        // @media (max-width: 600px) {
+        //   .book-popup {
+        //     max-width: 380px;
+        //     max-height: 85vh;
+        //     grid-template-columns: 1fr;
+        //     overflow-y: auto;
+        //   }
+
+        //   .book-popup-image {
+        //     min-height: 190px;
+        //     padding: 20px;
+        //   }
+
+        //   .book-popup-image img {
+        //     max-height: 160px;
+        //     max-width: 120px;
+        //   }
+
+        //   .book-popup-content {
+        //     padding: 25px;
+        //   }
+        // }
+
+/* ── LCC BOOK COLLECTION POPUP ── */
+.collection-popup-overlay {
+  position: fixed; inset: 0; z-index: 9999;
+  display: flex; padding: 20px; overflow-y: auto;
+  background: rgba(0,20,40,0.72);
+  backdrop-filter: blur(6px);
+  animation: collectionFade .25s ease;
+}
+.collection-popup {
   position: relative;
-  width: 100%;
-  max-width: 650px;
-  max-height: 85vh;
-  background: #fff;
-  display: grid;
-  grid-template-columns: 0.85fr 1.15fr;
+  width: 100%; max-width: 620px; margin: auto;
+  padding: 0 32px 28px;
+  border-radius: 16px;
+  border-top: 6px solid #FACC15;
   overflow: hidden;
-  border-radius: 6px;
-  box-shadow: 0 20px 60px rgba(0,0,0,.3);
-  animation: bookPopupEnter 0.4s ease;
+  text-align: center;
+  background:
+    linear-gradient(rgba(0,66,118,.08) 1px, transparent 1px) 0 0 / 28px 28px,
+    linear-gradient(90deg, rgba(0,66,118,.08) 1px, transparent 1px) 0 0 / 28px 28px,
+    #fff;
+  box-shadow: 0 30px 80px rgba(0,10,25,.5);
+  animation: collectionEnter .45s cubic-bezier(.22,1,.36,1);
 }
 
-.book-popup-close {
-  position: absolute;
-  top: 12px;
-  right: 14px;
-  z-index: 2;
-  border: none;
-  background: transparent;
-  color: #334155;
-  font-size: 26px;
-  cursor: pointer;
+/* bagian biru */
+.collection-popup-heading,
+.collection-popup-subtitle,
+.collection-popup-description { margin: 0 -32px; background: #004276; }
+.collection-popup-heading {
+  padding: 34px 48px 8px; color: #fff;
+  font-size: 29px; font-weight: 800; line-height: 1.15;
 }
+.collection-popup-subtitle { padding: 0 24px 12px; color: #FACC15; font-size: 14px; font-weight: 600; }
+.collection-popup-description { padding: 0 52px 26px; color: rgba(255,255,255,.88); font-size: 12.5px; line-height: 1.7; }
 
-.book-popup-image {
-  min-height: 340px;
-  padding: 28px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: linear-gradient(145deg, #002D52, #005A91);
-}
+/* bagian putih kotak-kotak */
+.collection-popup-image { margin: 6px -20px 10px; mix-blend-mode: multiply; }
+.collection-popup-image img { display: block; width: 100%; height: auto; max-height: 36vh; object-fit: contain; }
 
-.book-popup-image img {
-  max-width: 100%;
-  max-height: 290px;
-  width: auto;
-  object-fit: contain;
-  filter: drop-shadow(0 12px 18px rgba(0,0,0,.3));
+.collection-popup-button {
+  position: relative; overflow: hidden;
+  display: inline-flex; align-items: center; gap: 12px;
+  padding: 10px 10px 10px 26px; border-radius: 999px;
+  background: #004276; color: #fff;
+  font-size: 12px; font-weight: 700; letter-spacing: .1em; text-decoration: none;
+  animation: collectionGlow 2.2s ease-in-out infinite;
+  transition: transform .2s;
 }
+.collection-popup-button:hover { transform: translateY(-3px); }
+.collection-popup-button::before {
+  content: ""; position: absolute; top: 0; left: -70%;
+  width: 45%; height: 100%;
+  background: linear-gradient(110deg, transparent, rgba(255,255,255,.35), transparent);
+  animation: collectionShine 2.8s ease-in-out infinite;
+}
+.collection-popup-arrow {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 30px; height: 30px; border-radius: 50%;
+  background: #FACC15; color: #004276; font-size: 16px;
+  animation: collectionArrow 1.2s ease-in-out infinite;
+}
+.collection-popup-close {
+  position: absolute; top: 12px; right: 12px;
+  width: 32px; height: 32px; border-radius: 50%;
+  border: 1px solid rgba(255,255,255,.4); background: transparent; color: #fff;
+  font-size: 20px; line-height: 1; cursor: pointer;
+}
+.collection-popup-close:hover { background: #FACC15; color: #004276; }
 
-.book-popup-content {
-  padding: 38px 30px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
+@keyframes collectionFade { from { opacity: 0; } }
+@keyframes collectionEnter { from { opacity: 0; transform: translateY(20px) scale(.96); } }
+@keyframes collectionGlow {
+  0% { box-shadow: 0 0 0 0 rgba(250,204,21,.7); }
+  70%, 100% { box-shadow: 0 0 0 12px rgba(250,204,21,0); }
 }
-
-.book-popup-eyebrow {
-  color: #B58B27;
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: .18em;
-  margin-bottom: 12px;
-}
-
-.book-popup-subtitle {
-  color: #64748B;
-  font-size: 12px;
-}
-
-.book-popup-title {
-  color: #004276;
-  font-size: 30px;
-  font-weight: 800;
-  line-height: 1.15;
-  margin: 0 0 8px;
-}
-
-.book-popup-book-subtitle {
-  color: #B58B27;
-  font-size: 13px;
-  font-weight: 600;
-}
-
-.book-popup-description {
-  color: #64748B;
-  font-size: 13px;
-  line-height: 1.75;
-  margin-bottom: 24px;
-}
-
-.book-popup-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 18px;
-  width: fit-content;
-  background: #FACC15;
-  color: #004276;
-  padding: 12px 18px;
-  text-decoration: none;
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: .08em;
-}
-
-.book-popup-bottom {
-  color: #94A3B8;
-  font-size: 8px;
-  font-weight: 700;
-  letter-spacing: .16em;
-  margin-top: 24px;
-}
+@keyframes collectionShine { 0%, 40% { left: -70%; } 100% { left: 140%; } }
+@keyframes collectionArrow { 50% { transform: translateX(4px); } }
 
 @media (max-width: 600px) {
-  .book-popup {
-    max-width: 380px;
-    max-height: 85vh;
-    grid-template-columns: 1fr;
-    overflow-y: auto;
-  }
-
-  .book-popup-image {
-    min-height: 190px;
-    padding: 20px;
-  }
-
-  .book-popup-image img {
-    max-height: 160px;
-    max-width: 120px;
-  }
-
-  .book-popup-content {
-    padding: 25px;
-  }
+  .collection-popup-heading { padding: 52px 40px 8px; font-size: 21px; }
+  .collection-popup-description { padding: 0 24px 20px; font-size: 12px; }
 }
-
+@media (prefers-reduced-motion: reduce) {
+  .collection-popup-button, .collection-popup-button::before, .collection-popup-arrow { animation: none; }
+}
 
 /* ── FLOATING CONTACT BUTTONS ── */
 .floating-actions {
@@ -1766,6 +1866,7 @@ export default function About() {
 
       <div className="home-page">
         {/* ── FEATURED BOOK POPUP ── */}
+        {/* ──
         {showBookPopup && featuredBookPopup.enabled && (
           <div
             className="book-popup-overlay"
@@ -1814,6 +1915,57 @@ export default function About() {
                   LEARN MORE. GROW FURTHER.
                 </span>
               </div>
+            </div>
+          </div>
+        )}
+        ── */}
+        {/* ── LCC BOOK COLLECTION POPUP ── */}
+        {showBookPopup && featuredBookPopup.enabled && (
+          <div
+            className="collection-popup-overlay"
+            onClick={() => setShowBookPopup(false)}
+          >
+            <div
+              className="collection-popup"
+              onClick={(e) => e.stopPropagation()}
+              role="dialog"
+              aria-modal="true"
+              aria-labelledby="collection-popup-title"
+            >
+              <button
+                type="button"
+                className="collection-popup-close"
+                onClick={() => setShowBookPopup(false)}
+                aria-label="Close popup"
+              >
+                ×
+              </button>
+
+              <h2
+                className="collection-popup-heading"
+                id="collection-popup-title"
+              >
+                {featuredBookPopup.title}
+              </h2>
+              <p className="collection-popup-subtitle">
+                {featuredBookPopup.subtitle}
+              </p>
+              <p className="collection-popup-description">
+                {featuredBookPopup.description}
+              </p>
+
+              <div className="collection-popup-image">
+                <img src={featuredBookPopup.image} alt="LCC Book Collection" />
+              </div>
+
+              <Link
+                href={featuredBookPopup.link}
+                className="collection-popup-button"
+                onClick={() => setShowBookPopup(false)}
+              >
+                {featuredBookPopup.buttonText}
+                <span className="collection-popup-arrow">→</span>
+              </Link>
             </div>
           </div>
         )}
